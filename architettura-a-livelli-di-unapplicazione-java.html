@@ -18,7 +18,7 @@
         <link rel="prev" href="introduzione.html">
       
       
-        <link rel="next" href="strumenti-utilizzati-nel-presente-documento.html">
+        <link rel="next" href="gli-strumenti-del-documento.html">
       
       
         
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -367,14 +369,14 @@
   
   
     <li class="md-nav__item">
-      <a href="strumenti-utilizzati-nel-presente-documento.html" class="md-nav__link">
+      <a href="gli-strumenti-del-documento.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. Strumenti utilizzati nel presente documento
+    3. Gli strumenti del documento
   
 
     
@@ -394,14 +396,14 @@
   
   
     <li class="md-nav__item">
-      <a href="-e-jpa-una-panoramica.html" class="md-nav__link">
+      <a href="jpa--in-sintesi.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4.  e JPA: una panoramica
+    4. JPA : in sintesi
   
 
     
@@ -482,7 +484,7 @@
   <span class="md-ellipsis">
     
   
-    7. Versione 3: Porting dell'applicazione PAM su un server applicativo GlassFish
+    7. Versione 3: Porting dell’applicazione PAM su un server applicativo Glassfish
   
 
     
@@ -509,7 +511,7 @@
   <span class="md-ellipsis">
     
   
-    8. Versione 4 – Client/Server in un'architettura di servizi web
+    8. Versione 4 – client/server in un’architettura di servizi web
   
 
     
@@ -583,14 +585,14 @@
   
   
     <li class="md-nav__item">
-      <a href="versione-6---integrazione-del-livello-web-in-unarchitettura-jsfejb-a-tre-livelli.html" class="md-nav__link">
+      <a href="versione-6---integrazione-del-livello-web-in-unarchitettura-a-3-livelli-jsf--ejb.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. Versione 6 - Integrazione del livello web in un'architettura JSF/EJB a tre livelli
+    11. Versione 6 - Integrazione del livello web in un'architettura a 3 livelli JSF / EJB
   
 
     
@@ -610,14 +612,14 @@
   
   
     <li class="md-nav__item">
-      <a href="versione-7---applicazione-web-pam-multi-vistamulti-pagina.html" class="md-nav__link">
+      <a href="versione-7---applicazione-web-pam-multi-vista--multi-pagina.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Versione 7 - Applicazione web PAM multi-vista/multi-pagina
+    12. Versione 7 - Applicazione web PAM multi-vista / multi-pagina
   
 
     
@@ -644,7 +646,7 @@
   <span class="md-ellipsis">
     
   
-    13. Versione 8: Porting dell'applicazione in un ambiente Spring / Tomcat
+    13. Versione 8: Porting dell’applicazione in un ambiente Spring / Tomcat
   
 
     
@@ -671,7 +673,7 @@
   <span class="md-ellipsis">
     
   
-    14. Versione 9: Implementazione del livello web con PrimeFaces
+    14. Versione 9: Implementazione del livello web con Primefaces
   
 
     
@@ -701,82 +703,82 @@
 
 
 
-<p><a id="architecture-en-couches"></a>
-<a id="refheading87347112820228"></a></p>
+<p><span id="architecture-en-couches" name="architecture-en-couches" class="odt-bookmark-anchor"></span>
+<span id="refheading87347112820228" name="refheading87347112820228" class="odt-bookmark-anchor"></span></p>
 <h1 id="2-architettura-a-livelli-di-unapplicazione-java">2. <span style="color: #365f91">Architettura a livelli di un&#x27;applicazione Java</span></h1>
-<p>Un&#x27;applicazione Java è spesso suddivisa in livelli, ciascuno con un ruolo ben definito. Consideriamo un&#x27;architettura comune, l&#x27;architettura a tre livelli:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000006E80000011C9BFD876E.png" width="680" height="109" style="display:inline-block; margin:4px;width:17.999cm;height:2.891cm;" class="odt-zoomable" data-zoom-src="images/10000000000006E80000011C9BFD876E.png" /></td></tr></table>
+<p>Un’applicazione Java è spesso suddivisa in livelli, ciascuno dei quali ha un ruolo ben definito. Consideriamo un’architettura comune, quella a tre livelli:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000006E80000011C9BFD876E.png" width="680" height="109" style="display:inline-block; margin:4px;width:17.999cm;height:2.891cm;" class="odt-zoomable" data-zoom-src="images/10000000000006E80000011C9BFD876E.png" /></td></tr></table>
 
 <ul>
-  <li>Il livello [1], qui indicato come [ui] (User Interface), è il livello che interagisce con l&#x27;utente tramite una GUI Swing, un&#x27;interfaccia console o un&#x27;interfaccia web. Il suo ruolo è quello di fornire i dati provenienti dall&#x27;utente al livello [2] o di presentare all&#x27;utente i dati forniti dal livello [2].
+  <li>il livello [1], qui denominato [ui] (User Interface), è il livello che interagisce con l’utente tramite un’interfaccia grafica Swing, un’interfaccia da console o un’interfaccia web. Il suo ruolo è quello di fornire i dati provenienti dall’utente al livello [2] oppure di presentare all’utente i dati forniti dal livello [2].
   </li>
-  <li>Il livello [2], qui indicato come [business], è il livello che applica le cosiddette regole di business — ovvero la logica specifica dell’applicazione — senza preoccuparsi della provenienza dei dati che riceve o della destinazione dei risultati che produce.
+  <li>Il livello [2], qui denominato [metier], è il livello che applica le cosiddette regole di business, c.a.d. la logica specifica dell’applicazione, senza preoccuparsi della provenienza dei dati che le vengono forniti né della destinazione dei risultati che produce.
   </li>
-  <li>Il livello [3], qui indicato come [DAO] (Data Access Object), è il livello che fornisce al livello [2] i dati pre-memorizzati (file, database, ecc.) e memorizza alcuni dei risultati forniti dal livello [2].
+  <li>il livello [3], qui denominato [DAO] (Data Access Object), è il livello che fornisce al livello [2] dati pre-registrati (file, database, ...) e che registra alcuni dei risultati forniti dal livello [2].
   </li>
 </ul>
 
-<p>Esistono vari modi per implementare il livello [DAO]. Esaminiamone alcuni:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000074E000001438203730E.png" width="680" height="118" style="display:inline-block; margin:4px;width:17.999cm;height:3.11cm;" class="odt-zoomable" data-zoom-src="images/100000000000074E000001438203730E.png" /></td></tr></table>
+<p>Esistono diverse possibilità per implementare il livello [DAO]. Esaminiamone alcune:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000074E000001438203730E.png" width="680" height="117" style="display:inline-block; margin:4px;width:17.999cm;height:3.108cm;" class="odt-zoomable" data-zoom-src="images/100000000000074E000001438203730E.png" /></td></tr></table>
 
-<p>Il livello [JDBC] sopra indicato è il livello standard utilizzato in Java per accedere ai database. Esso isola il livello [DAO] dal DBMS che gestisce il database. In teoria, è possibile cambiare DBMS senza modificare il codice del livello [DAO]. Nonostante questo vantaggio, l&#x27;API JDBC presenta alcuni svantaggi:</p>
+<p>Il livello [JDBC] sopra indicato è il livello standard utilizzato in Java per accedere ai database. Esso isola il livello [DAO] dal livello SGBD che gestisce il database. In teoria è possibile cambiare il SGBD senza modificare il codice del livello [DAO]. Nonostante questo vantaggio, il API JDBC presenta alcuni svantaggi:</p>
 <ul>
-  <li>Tutte le operazioni sul DBMS possono generare l&#x27;eccezione SQLException. Ciò costringe il codice chiamante (in questo caso il livello [DAO]) a racchiuderle in blocchi try/catch, rendendo così il codice piuttosto verboso.
+  <li>tutte le operazioni sul SGBD possono generare l’eccezione controllata (checked) SQLException. Ciò obbliga il codice chiamante (in questo caso il livello [DAO]) a racchiuderle in blocchi try/catch, rendendo così il codice piuttosto pesante.
   </li>
-  <li>Il livello [DAO] non è completamente indipendente dal DBMS. Ad esempio, i DBMS dispongono di metodi proprietari per la generazione automatica dei valori delle chiavi primarie che il livello [DAO] non può ignorare. Pertanto, quando si inserisce un record:
+  <li>il livello [DAO] non è completamente indipendente dal SGBD. Questi ultimi, ad esempio, dispongono di metodi proprietari per la generazione automatica dei valori delle chiavi primarie che il livello [DAO] non può ignorare. Pertanto, durante l’inserimento di un record:
     <ul>
-      <li>Con Oracle, il livello [DAO] deve prima ottenere un valore per la chiave primaria del record e poi inserire il record.
+      <li>con Oracle, il livello [DAO] deve prima ottenere un valore per la chiave primaria del record e poi inserirlo.
       </li>
-      <li>Con SQL Server, il livello [DAO] inserisce il record, al quale il DBMS assegna automaticamente un valore di chiave primaria, valore che viene restituito al livello [DAO].
+      <li>con SQL Server, il livello [DAO] inserisce il record, al quale viene assegnato automaticamente un valore di chiave primaria dal livello SGBD; tale valore viene poi restituito al livello [DAO].
       </li>
     </ul>
   </li>
 </ul>
 
-<p>Queste differenze possono essere eliminate utilizzando le procedure memorizzate. Nell&#x27;esempio precedente, il livello [DAO] chiamerà una procedura memorizzata in Oracle o SQL Server che tiene conto delle caratteristiche specifiche del DBMS. Queste saranno nascoste al livello [DAO]. Tuttavia, mentre il cambio di DBMS non richiederà la riscrittura del livello [DAO], richiederà comunque la riscrittura delle procedure memorizzate. Questo potrebbe non essere considerato un ostacolo insormontabile.</p>
-<p>Sono stati compiuti numerosi sforzi per isolare il livello [DAO] dagli aspetti proprietari dei DBMS. Una soluzione che ha riscosso grande successo in questo ambito negli ultimi anni è <strong>Hibernate</strong>:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000074F0000011BD92904A5.png" width="680" height="103" style="display:inline-block; margin:4px;width:17.999cm;height:2.722cm;" class="odt-zoomable" data-zoom-src="images/100000000000074F0000011BD92904A5.png" /></td></tr></table>
+<p>Queste differenze possono essere eliminate tramite l’uso di procedure memorizzate. Nell’esempio precedente, il livello [DAO] richiamerà una procedura memorizzata in Oracle o in SQL Server che terrà conto delle particolarità del livello SGBD. Queste saranno nascoste al livello [DAO]. Tuttavia, sebbene la modifica di SGBD non comporti la riscrittura del livello [DAO], essa implica comunque la riscrittura delle procedure memorizzate. Ciò potrebbe non essere considerato un ostacolo insormontabile.</p>
+<p>Sono stati compiuti numerosi sforzi per isolare il livello [DAO] dagli aspetti proprietari di SGBD. Una soluzione che ha riscosso un vero successo in questo ambito negli ultimi anni è quella <strong>di Hibernate</strong>:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000074F0000011BD92904A5.png" width="680" height="103" style="display:inline-block; margin:4px;width:17.999cm;height:2.722cm;" class="odt-zoomable" data-zoom-src="images/100000000000074F0000011BD92904A5.png" /></td></tr></table>
 
-<p>Il livello [Hibernate] si colloca tra il livello [DAO] scritto dallo sviluppatore e il livello [JDBC]. Hibernate è un ORM (Object-Relational Mapper), uno strumento che fa da ponte tra il mondo relazionale dei database e quello degli oggetti manipolati da Java. Lo sviluppatore del livello [DAO] non vede più il livello [JDBC] né le tabelle del database di cui desidera utilizzare il contenuto. Vede solo la rappresentazione a oggetti del database, fornita dal livello [Hibernate]. Il collegamento tra le tabelle del database e gli oggetti gestiti dal livello [DAO] viene stabilito principalmente in due modi:</p>
+<p>Il livello [Hibernate] si colloca tra il livello [DAO] scritto dallo sviluppatore e il livello [JDBC]. Hibernate è un ORM (Object Relational Mapper), uno strumento che fa da ponte tra il mondo relazionale dei database e quello degli oggetti gestiti da Java. Lo sviluppatore del livello [DAO] non vede più né il livello [JDBC] né le tabelle del database di cui intende sfruttare il contenuto. Vede solo l’immagine oggetto del database, fornita dal livello [Hibernate]. Il collegamento tra le tabelle del database e gli oggetti gestiti dal livello [DAO] avviene principalmente in due modi:</p>
 <ul>
-  <li>tramite file di configurazione in stile XML
+  <li>tramite file di configurazione di tipo XML
   </li>
-  <li>tramite annotazioni Java nel codice, una tecnica disponibile solo a partire da JDK 1.5
+  <li>tramite annotazioni Java nel codice, tecnica disponibile solo a partire dalla versione 1.5 di JDK
   </li>
 </ul>
 
-<p>Il livello [Hibernate] è un livello di astrazione progettato per essere il più trasparente possibile. Lo scenario ideale è che lo sviluppatore del livello [DAO] non si renda assolutamente conto di lavorare con un database. Ciò è fattibile se non è lui a scrivere la configurazione che fa da ponte tra il mondo relazionale e quello orientato agli oggetti. La configurazione di questo ponte è piuttosto delicata e richiede una certa esperienza.</p>
-<p>Il livello [4] degli oggetti, che rispecchia il database, è chiamato &quot;contesto di persistenza&quot;. Un livello [DAO] basato su Hibernate esegue operazioni di persistenza (CRUD: create, read, update, delete) sugli oggetti nel contesto di persistenza; queste operazioni vengono tradotte da Hibernate in istruzioni SQL eseguite dal livello JDBC. Per le operazioni di interrogazione del database (SQL SELECT), Hibernate fornisce agli sviluppatori un HQL (Hibernate Query Language) per interrogare il contesto di persistenza [4] piuttosto che il database stesso.</p>
-<p>Hibernate è popolare ma complesso da padroneggiare. La curva di apprendimento, spesso presentata come facile, è in realtà piuttosto ripida. Non appena si dispone di un database con tabelle che presentano relazioni uno-a-molti o molti-a-molti, la configurazione del ponte relazionale/oggetto va oltre le capacità di un principiante medio. Errori di configurazione possono portare ad applicazioni con prestazioni scadenti.</p>
-<p>Alla luce del successo dei prodotti ORM, Sun, il creatore di Java, ha deciso di standardizzare un livello ORM tramite una specifica chiamata JPA (Java Persistence API), che è stata rilasciata insieme a Java 5. La specifica JPA è stata implementata da vari prodotti: <strong>Hibernate</strong>, <strong>TopLink, EclipseLink, OpenJPA, ecc.</strong> Con JPA, l&#x27;architettura precedente diventa la seguente:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000007BC0000012E769EA268.png" width="680" height="104" style="display:inline-block; margin:4px;width:17.999cm;height:2.745cm;" class="odt-zoomable" data-zoom-src="images/10000000000007BC0000012E769EA268.png" /></td></tr></table>
+<p>Il livello [Hibernate] è un livello di astrazione che mira a essere il più trasparente possibile. L&#x27;obiettivo ideale è che lo sviluppatore del livello [DAO] possa ignorare completamente il fatto di lavorare con un database. Ciò è possibile se non è lui a scrivere la configurazione che funge da ponte tra il mondo relazionale e quello degli oggetti. La configurazione di questo ponte è piuttosto complessa e richiede una certa dimestichezza.</p>
+<p>Il livello [4] degli oggetti, che rispecchia il BD, è denominato «contesto di persistenza». Un livello [DAO] basato su Hibernate esegue operazioni di persistenza (CRUD: create - read - update - delete) sugli oggetti del contesto di persistenza, azioni tradotte da Hibernate in comandi SQL eseguiti dal livello JDBC. Per le operazioni di interrogazione del database (il SQL Select), Hibernate mette a disposizione dello sviluppatore un linguaggio HQL (Hibernate Query Language) per interrogare il contesto di persistenza [4] e non la BD stessa.</p>
+<p>Hibernate è molto diffuso ma complesso da padroneggiare. La curva di apprendimento, spesso descritta come facile, è in realtà piuttosto ripida. Non appena si ha a che fare con un database contenente tabelle con relazioni uno-a-molti o molti-a-molti, la configurazione del ponte relazionale/oggetti non è alla portata del primo principiante che capita. Errori di configurazione possono portare a applicazioni poco performanti.</p>
+<p>Visto il successo dei prodotti ORM, Sun, il creatore di Java, ha deciso di standardizzare un livello ORM tramite una specifica denominata JPA (Java Persistence API), apparsa contemporaneamente a Java 5. La specifica JPA è stata implementata da diversi prodotti: <strong>Hibernate</strong>, <strong>Toplink, EclipseLink, OpenJpa, ....</strong> Con JPA, l’architettura precedente diventa la seguente:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007BC0000012E769EA268.png" width="680" height="104" style="display:inline-block; margin:4px;width:17.999cm;height:2.745cm;" class="odt-zoomable" data-zoom-src="images/10000000000007BC0000012E769EA268.png" /></td></tr></table>
 
-<p>Il livello [DAO] ora interagisce con la specifica JPA, un insieme di interfacce. Gli sviluppatori hanno guadagnato in termini di standardizzazione. In precedenza, se uno sviluppatore cambiava il proprio livello ORM, doveva anche cambiare il proprio livello [DAO], che era stato scritto per interagire con un ORM specifico. Ora, scriverà un livello [DAO] che interagisce con un livello JPA. Indipendentemente dal prodotto che implementa il livello JPA, l&#x27;interfaccia presentata al livello [DAO] rimane la stessa.</p>
-<p>In questo documento, useremo un livello [DAO] costruito sopra un livello JPA/Hibernate o JPA/EclipseLink. Useremo anche il framework Spring 2.8 per collegare questi livelli tra loro.</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000008410000017C07262FF8.png" width="680" height="122" style="display:inline-block; margin:4px;width:17.999cm;height:3.237cm;" class="odt-zoomable" data-zoom-src="images/10000000000008410000017C07262FF8.png" /></td></tr></table>
+<p>Il livello [DAO] interagisce ora con la specifica JPA, un insieme di interfacce. Lo sviluppatore ha ottenuto un vantaggio in termini di standardizzazione. In precedenza, se modificava il proprio livello ORM, doveva modificare anche il livello [DAO], che era stato scritto per interagire con uno specifico ORM. Ora scriverà un livello [DAO] che comunicherà con un livello JPA. Indipendentemente dal prodotto che lo implementa, l’interfaccia del livello JPA presentata al livello [DAO] rimane la stessa.</p>
+<p>In questo documento utilizzeremo un livello [DAO] basato su un livello JPA/Hibernate o JPA/EclipseLink. Inoltre, utilizzeremo il framework Spring 2.8 per collegare tra loro questi livelli.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000008410000017C07262FF8.png" width="680" height="122" style="display:inline-block; margin:4px;width:17.999cm;height:3.237cm;" class="odt-zoomable" data-zoom-src="images/10000000000008410000017C07262FF8.png" /></td></tr></table>
 
-<p>Il vantaggio principale di Spring è che consente di collegare i livelli tramite la configurazione anziché nel codice. Pertanto, se l’implementazione JPA/Hibernate deve essere sostituita con un’implementazione Hibernate senza JPA — ad esempio, perché l’applicazione è in esecuzione in un ambiente JDK 1.4 che non supporta JPA — questa modifica nell’implementazione del livello [DAO] non ha alcun impatto sul codice del livello [business]. È necessario modificare solo il file di configurazione di Spring che collega i livelli tra loro.</p>
-<p>Con Java EE 5 esiste un&#x27;altra soluzione: implementare i livelli [business] e [DAO] utilizzando EJB3 (Enterprise JavaBeans versione 3):</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000008360000018F24F4901E.png" width="680" height="129" style="display:inline-block; margin:4px;width:17.999cm;height:3.417cm;" class="odt-zoomable" data-zoom-src="images/10000000000008360000018F24F4901E.png" /></td></tr></table>
+<p>Il grande vantaggio di Spring è che consente di collegare i livelli tramite configurazione e non nel codice. Pertanto, se l’implementazione JPA / Hibernate deve essere sostituita da un&#x27;implementazione Hibernate senza JPA, perché, ad esempio, l&#x27;applicazione viene eseguita in un ambiente JDK 1.4 che non supporta JPA, questo cambiamento nell’implementazione del livello [DAO] non ha alcun impatto sul codice del livello [métier]. Deve essere modificato solo il file di configurazione Spring che collega i livelli tra loro.</p>
+<p>Con Java EE 5, esiste un’altra soluzione: implementare i livelli [metier] e [DAO] utilizzando EJB3 (Enterprise Java Bean versione 3):</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000008360000018F24F4901E.png" width="680" height="129" style="display:inline-block; margin:4px;width:17.999cm;height:3.417cm;" class="odt-zoomable" data-zoom-src="images/10000000000008360000018F24F4901E.png" /></td></tr></table>
 
-<p>Vedremo che questa soluzione non è molto diversa da quella che utilizza Spring. L&#x27;ambiente Java EE 5 è disponibile all&#x27;interno dei cosiddetti server applicativi come <em>Sun Application Server 9.x (Glassfish), JBoss Application Server, Oracle Container for Java (OC4J),</em> ... Un server applicativo è essenzialmente un server di applicazioni web. Esistono anche i cosiddetti ambienti EE 5 &quot;stand-alone&quot;, ovvero quelli che possono essere utilizzati al di fuori di un server applicativo. È il caso di JBoss EJB3 o OpenEJB.</p>
-<p>In un ambiente EE5, i livelli sono implementati da oggetti chiamati EJB (Enterprise Java Beans). Nelle versioni precedenti di EE, gli EJB (EJB 2.x) erano noti per essere difficili da implementare e testare, e talvolta presentavano prestazioni insufficienti. Si distingue tra bean &quot;entity&quot; EJB 2.x e bean &quot;session&quot; EJB 2.x. In breve, un EJB 2.x &quot;entity&quot; corrisponde a una riga di una tabella di database, mentre un EJB 2.x &quot;session&quot; è un oggetto utilizzato per implementare i livelli [logica di business] e [DAO] di un&#x27;architettura multistrato. Una delle critiche principali mosse ai livelli implementati con gli EJB è che possono essere utilizzati solo all&#x27;interno di contenitori EJB, un servizio fornito dall&#x27;ambiente EE (Enterprise Edition). Questo ambiente, più complesso da configurare rispetto a un ambiente SE (Standard Edition), può scoraggiare gli sviluppatori dall&#x27;effettuare test frequenti. Tuttavia, esistono ambienti di sviluppo Java che facilitano l&#x27;uso di un server applicativo automatizzando la distribuzione degli EJB sul server: <em>Eclipse, NetBeans, JDeveloper, IntelliJ IDEA</em>. In questa sede utilizzeremo <em>NetBeans 6.8</em> e il server applicativo <em>GlassFish v3</em>.</p>
-<p>Il framework <strong>Spring</strong> è stato creato in risposta alla complessità di EJB2. In un ambiente SE, Spring fornisce un numero significativo di servizi tipicamente offerti dagli ambienti EE. Ad esempio, nella sezione &quot;Persistenza dei dati&quot;, Spring fornisce i pool di connessioni e i gestori di transazioni richiesti dalle applicazioni. L&#x27;emergere di Spring ha favorito una cultura dei test unitari, che è diventata più facile da implementare nel contesto SE rispetto a quello EE. Spring consente l&#x27;implementazione di livelli applicativi utilizzando oggetti Java standard (POJO, Plain Old/Ordinary Java Object), consentendone il riutilizzo in altri contesti. Infine, integra numerosi strumenti di terze parti in modo abbastanza trasparente, in particolare strumenti di persistenza come Hibernate, EclipseLink, iBatis, ...  </p>
-<p>Java EE 5 è stato progettato per ovviare alle carenze della specifica EJB 2. EJB 2.x si è evoluto in EJB 3. Si tratta di POJO annotati con tag che li rendono oggetti speciali quando si trovano all&#x27;interno di un contenitore EJB 3. All&#x27;interno del contenitore, l&#x27;EJB 3 può sfruttare i servizi del contenitore (pool di connessioni, gestore delle transazioni, ecc.). Al di fuori del contenitore EJB3, l&#x27;EJB3 diventa un oggetto Java standard. Le sue annotazioni EJB vengono ignorate.</p>
-<p>Sopra, abbiamo rappresentato Spring e un contenitore EJB3 come una possibile infrastruttura (framework) per la nostra architettura multistrato. È questa infrastruttura che fornirà i servizi di cui abbiamo bisogno: un pool di connessioni e un gestore delle transazioni.</p>
+<p>Vedremo che questa soluzione non è molto diversa da quella che utilizza Spring. L&#x27;ambiente Java EE5 è disponibile all&#x27;interno dei cosiddetti server applicativi, quali <em>Sun Application Server 9.x (Glassfish), Jboss Application Server, Oracle Container for Java (OC4J),</em> ... Un server di applicazioni è essenzialmente un server di applicazioni web. Esistono anche ambienti EE 5 detti “stand-alone”, c.a.d. che possono essere utilizzati al di fuori di un server applicativo. È il caso di JBoss, EJB3 o OpenEJB.</p>
+<p>In un ambiente EE5, i livelli sono implementati da oggetti denominati EJB (Enterprise Java Bean). Nelle versioni precedenti di EE, i EJB (EJB 2.x) erano considerati difficili da implementare, da testare e talvolta poco performanti. Si distinguono i EJB2.x &quot;entity&quot; e i EJB2.x &quot;session&quot;. In breve, un EJB2.x &quot;entity&quot; rappresenta una riga di una tabella di database, mentre un EJB2.x &quot;session&quot; è un oggetto utilizzato per implementare i livelli [metier], [DAO] di un’architettura multistrato. Una delle principali critiche mosse ai livelli implementati con EJB è che sono utilizzabili solo all’interno di contenitori EJB, un servizio fornito dall’ambiente EE. Questo ambiente, più complesso da implementare rispetto a un ambiente SE (Standard Edition), può scoraggiare lo sviluppatore dall’effettuare test frequenti. Tuttavia, esistono ambienti di sviluppo Java che facilitano l’utilizzo di un server applicativo automatizzando la distribuzione dei EJB sul server: <em>Eclipse, NetBeans, JDeveloper, IntelliJ e IDEA</em>. In questa sede utilizzeremo <em>NetBeans 6.8</em> e il server applicativo <em>GlassFish v3</em>.</p>
+<p>Il framework <strong>Spring</strong> è nato in risposta alla complessità dei EJB2. Spring fornisce, in un ambiente SE, un numero significativo dei servizi solitamente forniti dagli ambienti EE. Pertanto, nella sezione “Persistenza dei dati”, Spring fornisce i pool di connessione e i gestori di transazioni necessari alle applicazioni. L’emergere di Spring ha favorito la diffusione dei test unitari, diventati più facili da implementare nel contesto SE rispetto a quello EE. Spring consente l’implementazione dei livelli di un’applicazione tramite oggetti Java classici (POJO, Plain Old/Ordinary Java Object), permettendo il loro riutilizzo in un altro contesto.  Infine, integra numerosi strumenti di terze parti in modo abbastanza trasparente, in particolare strumenti di persistenza come Hibernate, EclipseLink, Ibatis, ...  </p>
+<p>Java EE5 è stato progettato per colmare le lacune della specifica EJB2. I EJB 2.x sono diventati i EJB3. Questi sono POJOs contrassegnati da annotazioni che li rendono oggetti particolari quando si trovano all’interno di un contenitore EJB3. All’interno di quest’ultimo, l’EJB3 potrà usufruire dei servizi del contenitore (pool di connessioni, gestore delle transazioni, ecc.). Al di fuori del contenitore EJB3, l’oggetto EJB3 diventa un normale oggetto Java. Le sue annotazioni EJB vengono ignorate.</p>
+<p>Quanto sopra illustra Spring e un contenitore EJB3 come possibile infrastruttura (framework) della nostra architettura multistrato. È questa infrastruttura che fornirà i servizi di cui abbiamo bisogno: un pool di connessioni e un gestore di transazioni.</p>
 <ul>
-  <li>Con Spring, i livelli saranno implementati utilizzando POJO. Questi avranno accesso ai servizi di Spring (pool di connessioni, gestore delle transazioni) tramite l&#x27;iniezione di dipendenze in questi POJO: durante la loro creazione, Spring inietta i riferimenti ai servizi di cui avranno bisogno.
+  <li>Con Spring, i livelli saranno implementati con POJOs. Questi avranno accesso ai servizi di Spring (pool di connessioni, gestore delle transazioni) tramite l’iniezione di dipendenze in questi POJOs: durante la loro creazione, Spring inietta in essi i riferimenti ai servizi di cui avranno bisogno.
   </li>
-  <li>Con il contenitore EJB3, i livelli saranno implementati utilizzando EJB. Un&#x27;architettura a livelli implementata con EJB3 non è molto diversa da quella implementata con POJO istanziati da Spring. Troveremo molte somiglianze.
+  <li>Con il contenitore EJB3, i livelli saranno implementati con EJB. Un’architettura a livelli implementata con EJB3 è poco diversa da quella implementata con POJO istanziati da Spring. Troveremo molte somiglianze.
   </li>
 </ul>
 
 <ul>
-  <li>Infine, presenteremo un esempio di applicazione web a più livelli:
+  <li>Per concludere, presenteremo un esempio di applicazione web multistrato:
   </li>
 </ul>
 
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000082A000001A616D6D841.png" width="680" height="137" style="display:inline-block; margin:4px;width:17.999cm;height:3.634cm;" class="odt-zoomable" data-zoom-src="images/100000000000082A000001A616D6D841.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000082A000001A616D6D841.png" width="680" height="137" style="display:inline-block; margin:4px;width:17.999cm;height:3.634cm;" class="odt-zoomable" data-zoom-src="images/100000000000082A000001A616D6D841.png" /></td></tr></table>
 
 
 

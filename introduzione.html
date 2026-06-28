@@ -57,6 +57,8 @@
     
       <link rel="stylesheet" href="stylesheets/focus.css">
     
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -367,14 +369,14 @@
   
   
     <li class="md-nav__item">
-      <a href="strumenti-utilizzati-nel-presente-documento.html" class="md-nav__link">
+      <a href="gli-strumenti-del-documento.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. Strumenti utilizzati nel presente documento
+    3. Gli strumenti del documento
   
 
     
@@ -394,14 +396,14 @@
   
   
     <li class="md-nav__item">
-      <a href="-e-jpa-una-panoramica.html" class="md-nav__link">
+      <a href="jpa--in-sintesi.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4.  e JPA: una panoramica
+    4. JPA : in sintesi
   
 
     
@@ -482,7 +484,7 @@
   <span class="md-ellipsis">
     
   
-    7. Versione 3: Porting dell'applicazione PAM su un server applicativo GlassFish
+    7. Versione 3: Porting dell’applicazione PAM su un server applicativo Glassfish
   
 
     
@@ -509,7 +511,7 @@
   <span class="md-ellipsis">
     
   
-    8. Versione 4 – Client/Server in un'architettura di servizi web
+    8. Versione 4 – client/server in un’architettura di servizi web
   
 
     
@@ -583,14 +585,14 @@
   
   
     <li class="md-nav__item">
-      <a href="versione-6---integrazione-del-livello-web-in-unarchitettura-jsfejb-a-tre-livelli.html" class="md-nav__link">
+      <a href="versione-6---integrazione-del-livello-web-in-unarchitettura-a-3-livelli-jsf--ejb.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. Versione 6 - Integrazione del livello web in un'architettura JSF/EJB a tre livelli
+    11. Versione 6 - Integrazione del livello web in un'architettura a 3 livelli JSF / EJB
   
 
     
@@ -610,14 +612,14 @@
   
   
     <li class="md-nav__item">
-      <a href="versione-7---applicazione-web-pam-multi-vistamulti-pagina.html" class="md-nav__link">
+      <a href="versione-7---applicazione-web-pam-multi-vista--multi-pagina.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Versione 7 - Applicazione web PAM multi-vista/multi-pagina
+    12. Versione 7 - Applicazione web PAM multi-vista / multi-pagina
   
 
     
@@ -644,7 +646,7 @@
   <span class="md-ellipsis">
     
   
-    13. Versione 8: Porting dell'applicazione in un ambiente Spring / Tomcat
+    13. Versione 8: Porting dell’applicazione in un ambiente Spring / Tomcat
   
 
     
@@ -671,7 +673,7 @@
   <span class="md-ellipsis">
     
   
-    14. Versione 9: Implementazione del livello web con PrimeFaces
+    14. Versione 9: Implementazione del livello web con Primefaces
   
 
     
@@ -702,50 +704,62 @@
 
 
 <h1 id="1-introduzione">1. <span style="color: #365f91">Introduzione</span></h1>
-<p>Il PDF di questo documento è disponibile |<a href="https://1drv.ms/b/c/f53a919f43d27eb5/IQDbSOlLeF7pTrSKSyBBEFRXATPfA-zPCmi56IQiS2fex1c?e=gj4LY7">QUI</a>|.</p>
-<p>Gli esempi contenuti nel documento sono disponibili |<a href="https://1drv.ms/u/c/f53a919f43d27eb5/IQCZ95LuIXSNRYCSJdUFCeF9AdLszsH4OfSPdDqWA9LmYt0?e=vRuAOk">QUI</a>|.</p>
-<p>Questo documento si basa su un documento precedente redatto nel 2010 e intitolato &quot;Introduzione a Java EE con NetBeans 6.8 e il server GlassFish v3&quot;. Questa versione include principalmente le seguenti modifiche:</p>
+<p>Il codice PDF di questo documento è disponibile |<a href="https://1drv.ms/b/c/f53a919f43d27eb5/IQDbSOlLeF7pTrSKSyBBEFRXATPfA-zPCmi56IQiS2fex1c?e=INlBli">QUI</a>|.</p>
+<p>Gli esempi del documento sono disponibili |<a href="https://1drv.ms/u/c/f53a919f43d27eb5/IQCZ95LuIXSNRYCSJdUFCeF9AdLszsH4OfSPdDqWA9LmYt0?e=OcUvGy">QUI</a>|.</p>
+<p>Il presente documento riprende un precedente documento redatto nel 2010 e intitolato «Introduzione a Java EE con NetBeans 6.8 e il server GlassFish v3». Il presente documento apporta principalmente le seguenti modifiche:</p>
 <ul>
-<li>la sezione dedicata a JSF (Java Server Faces) è trattata in un documento separato: &quot;Introduzione a Java Server Faces, PrimeFaces e PrimeFaces Mobile&quot;, disponibile all&#x27;indirizzo [<a href="https://stahe.github.io/it-jsf2-pf-pfm-juin-2012/"><u><span style="color: #0563c1">https://stahe.github.io/en-jsf2-pf-pfm-juin-2012/</span></u></a>]. Utilizza funzionalità della versione 2 di JSF,</li>
-<li>i progetti sono progetti Maven.</li>
-</ul>
-<p><strong>Java EE</strong> sta per <strong>Java Enterprise Edition</strong>. <strong>J2EE</strong> (<strong>Java 2 Enterprise Edition</strong>) era il termine precedente. J2EE si riferisce alle tecnologie Java utilizzate per creare applicazioni aziendali con JDK 1.4 o versioni precedenti. Poiché JDK 1.5 ha introdotto numerose nuove funzionalità nel linguaggio Java, Sun ha introdotto nuove tecnologie basate su questo linguaggio potenziato per ovviare alle carenze di quelle stesse tecnologie all&#x27;interno di J2EE. Il termine Java EE 5 è stato quindi utilizzato per riferirsi all&#x27;insieme di tecnologie che collaborano per creare un&#x27;applicazione aziendale utilizzando la piattaforma Java. Al momento dell&#x27;aggiornamento di questo documento, l&#x27;ultima versione di Java EE è Java EE 6.</p>
-<p>Libri di <strong>Antonio Goncalves</strong>:</p>
-<ul>
-<li>Java EE 5, pubblicato da Eyrolles</li>
-<li>Beginning Java EE 6 Platform with Glassfish 3, pubblicato da Apress</li>
-</ul>
-<p>sono libri eccellenti per scoprire le tecnologie di Java EE 5 e Java EE 6. Tutte le principali tecnologie Java EE vengono esaminate nel contesto di casi di studio realistici. L&#x27;autore ha un sito web [<a href="http://www.antoniogoncalves.org/"><u><span style="color: #0563c1">http://www.antoniogoncalves.org</span></u></a>] che i lettori sono invitati a visitare.</p>
-<p>Questo documento esplora alcune delle tecnologie di Java EE 5. Creiamo un&#x27;applicazione di base a tre livelli [presentazione, logica di business, accesso ai dati] disponibile in diverse versioni:</p>
-<p>Un&#x27;applicazione web che utilizza le seguenti tecnologie:</p>
-<ul>
-<li><strong>Java Server Faces</strong>: per il livello web</li>
-<li><strong>EJB3</strong> o <strong>Spring</strong>: per il livello business</li>
-<li><strong>EJB3</strong> o <strong>Spring, JPA/Hibernate, JPA/EclipseLink</strong>: per creare diversi livelli di accesso ai dati</li>
-</ul>
-<p>Un&#x27;applicazione client/server che utilizza le seguenti tecnologie:</p>
-<ul>
-<li><strong>Swing</strong>: per il livello GUI client con supporto <strong>Spring</strong></li>
-<li><strong>EJB3</strong> o <strong>servizio web</strong>: per il livello server</li>
-</ul>
-<p>In questa sede non vengono trattate alcune tecnologie Java EE, come <strong>gli MDB</strong> (Message Driven Beans) o <strong>gli EJB3 con stato</strong>. Per saperne di più, si rimanda ai libri di Antonio Goncalves.</p>
-<p>Esistono altre tecnologie open source disponibili per la creazione di applicazioni a tre livelli. Una combinazione molto popolare è <strong>Spring</strong> (http://www.springframework.org/) / <strong>Hibernate</strong> (http://www.hibernate.org/). Per consentire al lettore di confrontare le tecnologie <strong>EJB3</strong> e <strong>Spring</strong>, l&#x27;applicazione precedente presenta versioni in cui <strong>Spring</strong> sostituisce <strong>EJB3</strong>.</p>
-<p>Questo documento è un tutorial (TD) utilizzato nel quinto anno della scuola di ingegneria ISTIA dell&#x27;Università di Angers [http://www.istia.univ-angers.fr]. Questo tutorial descrive l&#x27;applicazione da realizzare, le tecnologie Java da utilizzare e dove trovare informazioni. La soluzione proposta è spesso molto strutturata. Il compito pone delle domande senza fornire le risposte. Spetta allo studente trovarle.</p>
-<p>Il processo di apprendimento di Java EE qui delineato richiede un investimento di tempo stimato tra le 50 e le 100 ore. Il documento contiene una quantità significativa di codice, rendendo possibile il copia e incolla. Inoltre, tutti i progetti NetBeans sono descritti in dettaglio. Nel complesso, il documento fornisce i framework per le soluzioni e agli studenti viene chiesto di inserire alcuni dettagli. Il documento può essere utile anche a chi non può o non vuole investire così tanto tempo. È possibile concentrarsi esclusivamente sulle architetture descritte e saltare la sezione del codice oggetto delle domande.</p>
-<p>Per sviluppare ed eseguire l&#x27;applicazione, utilizziamo l&#x27;IDE NetBeans. NetBeans è un&#x27;applicazione che richiede un discreto impiego di risorse: per lavorare comodamente è necessario disporre di 1 GB di RAM. Può essere scaricato dall&#x27;URL <a href="http://www.netbeans.org/%5D">[<u><span style="color: #0563c1">http://www.netbeans.org/]</span></u></a>.</p>
-<p>Questo documento fa riferimento ai seguenti corsi:</p>
-<ol>
-<li><strong>Java 5 Persistence in Practice</strong>: [<a href="https://stahe.github.io/it-jpa-juin-2007/"><u><span style="color: #0563c1">https://stahe.github.io/it-jpa-juin-2007/</span></u></a>] - fornisce gli strumenti per costruire il livello di accesso ai dati con <strong>JPA</strong> (Java Persistence API)</li>
-</ol>
-<ol start="2">
-  <li><b>Introduzione al linguaggio Java </b>[<a href="https://stahe.github.io/it-java-sept-1998/"><u><span style="color: #0563c1">https://stahe.github.io/it-java-sept-1998/</span></u></a>] - per principianti
+  <li>la sezione JSF (Java Server Faces) è trattata in un documento a parte: “<a href="https://stahe.github.io/it-jsf2-pf-pfm-juin-2012/"><u><span style="color: #0563c1">Introduzione a Java Server Faces, PrimeFaces e PrimeFaces Mobile con esempi (2012)</span></u></a>”. In esso vengono utilizzate le funzionalità della versione 2 di JSF,
   </li>
-  <li><b>Introduzione a Java Server Faces, PrimeFaces e PrimeFaces Mobile attraverso esempi </b>[<a href="https://stahe.github.io/it-jsf2-pf-pfm-juin-2012/"><u><span style="color: #0563c1">https://stahe.github.io/it-jsf2-pf-pfm-juin-2012/</span></u></a>]
+  <li>i progetti sono progetti Maven.
+  </li>
+</ul>
+
+<p><strong>Java EE</strong> indica <strong>Java Enterprise Edition</strong>. <strong>J2EE</strong> (<strong>Java 2 Enterprise Edition</strong>) era il termine precedente. J2EE indica le tecnologie Java utilizzate per creare applicazioni aziendali con JDK 1.4 o versioni precedenti. Contemporaneamente all’introduzione della versione 1.5, che apportava numerose novità al linguaggio Java, Sun introduceva nuove tecnologie basate su questo linguaggio migliorato al fine di colmare le lacune presenti in quelle stesse tecnologie nella versione 1.3. Il termine Java EE 5 è stato quindi utilizzato per indicare l’insieme delle tecnologie che contribuiscono alla creazione di un’applicazione aziendale con la piattaforma Java. Al momento dell’aggiornamento del presente documento, l’ultima versione di Java EE è Java EE 6.</p>
+<p>I libri <strong>di Antonio Goncalves</strong>:</p>
+<ul>
+  <li>Java EE 5, edito da Eyrolles
+  </li>
+  <li>Beginning Java EE 6 Platform with Glassfish 3, edito da Apress
+  </li>
+</ul>
+
+<p>sono ottimi libri per scoprire le tecnologie di Java EE 5 e Java EE 6. Tutte le principali tecnologie di Java EE vengono esaminate nel contesto di casi di studio realistici. L’autore ha un sito web [http://www.antoniogoncalves.org] che il lettore è invitato a visitare.</p>
+<p>Il presente documento esamina alcune delle tecnologie di Java EE 5. In esso creiamo un&#x27;applicazione di base a tre livelli [présentation, métier, accès aux données] disponibile in diverse versioni:</p>
+<p>Un&#x27;applicazione web con le seguenti tecnologie:</p>
+<ul>
+  <li><b>Java Server Faces</b>: per il livello web
+  </li>
+  <li><b>EJB3 </b>o <b>Spring</b>: per il livello business
+  </li>
+  <li><b>EJB3 </b>oppure <b>Spring, JPA/Hibernate, JPA/EclipseLink</b>: per creare diversi livelli di accesso ai dati
+  </li>
+</ul>
+
+<p>Un&#x27;applicazione client/server con le seguenti tecnologie:</p>
+<ul>
+  <li><b>Swing</b>: per il livello grafico client con supporto <b>Spring</b>
+  </li>
+  <li><b>EJB3 </b>o <b>servizio web</b>: per il livello server
+  </li>
+</ul>
+
+<p>Alcune tecnologie Java EE non vengono illustrate, come ad esempio i <strong>MDB</strong> (Message Driven Bean) o i <strong>EJB3 stateful</strong>. Per approfondirle, si consiglia di consultare i libri di Antonio Goncalves.</p>
+<p>Esistono altre tecnologie open source disponibili per creare applicazioni a tre livelli. Una combinazione molto diffusa è <strong>Spring</strong> (http://www.springframework.org/) / <strong>Hibernate</strong> (http://www.hibernate.org/). Per consentire al lettore di confrontare le tecnologie <strong>EJB3</strong> e <strong>Spring</strong>, l’applicazione precedente è disponibile in versioni in cui <strong>Spring</strong> sostituisce <strong>EJB3</strong>.</p>
+<p>Il presente documento è un TD (Esercitazione) utilizzato al quinto anno della facoltà di ingegneria ISTIA dell’Università di Angers [http://www.istia.univ-angers.fr]. Questo TD descrive l’applicazione da realizzare, le tecnologie Java da utilizzare e dove reperire le informazioni. La soluzione proposta è spesso molto ben definita. Il TD pone domande alle quali non fornisce le risposte. Spetta allo studente trovarle.</p>
+<p>L’apprendimento di Java EE qui proposto richiede un impegno da parte del lettore stimato tra le 50 e le 100 ore. Il documento contiene molto codice che consente di copiare e incollare. Inoltre, tutti i progetti NetBeans sono descritti in dettaglio. Nel complesso, il documento fornisce le strutture di base delle soluzioni e allo studente viene chiesto di fornirne alcuni dettagli. Il documento può essere utile anche a chi non può o non vuole dedicarvi così tanto tempo. È possibile concentrarsi esclusivamente sulle architetture descritte e tralasciare la parte relativa al codice oggetto delle domande.</p>
+<p>Per sviluppare ed eseguire l’applicazione, utilizziamo NetBeans IDE. NetBeans è un prodotto piuttosto pesante: è consigliabile disporre di 1 GB di RAM per lavorare comodamente. È possibile scaricarlo all’indirizzo [http://www.netbeans.org/].</p>
+<p>Il documento fa riferimento ai seguenti corsi:</p>
+<ol>
+  <li><b>Persistenza Java 5 nella pratica</b>: [<a href="https://stahe.github.io/it-jpa-juin-2007/"><u><span style="color: #0563c1">Persistenza in Java 5 attraverso la pratica (2007)</span></u></a>] - fornisce gli strumenti per costruire il livello di accesso ai dati con <b>JPA </b>(Java Persistence API)
+  </li>
+  <li><b>Introduzione al linguaggio Java </b>[<a href="https://stahe.github.io/it-java-sept-1998/"><u><span style="color: #0563c1">Introduzione al linguaggio Java (1998)</span></u></a>] - per principianti
+  </li>
+  <li><b>Introduzione con esempi pratici a Java Server Faces, PrimeFaces e PrimeFaces Mobile </b>[<a href="https://stahe.github.io/it-jsf2-pf-pfm-juin-2012/"><u><span style="color: #0563c1">Introduzione a Java Server Faces, PrimeFaces e PrimeFaces Mobile con esempi (2012)</span></u></a>]
   </li>
 </ol>
 
-<p>Questi materiali didattici sono di seguito citati come [<strong>rif1</strong>], [<strong>rif2</strong>] e [<strong>rif3</strong>].</p>
-<p>Serge Tahé, giugno 2012.</p>
+<p>Questi materiali didattici sono successivamente citati come [ref1], [ref2] e [ref3].</p>
+<p><strong>Serge Tahé</strong>, giugno 2012.</p>
 
 
 

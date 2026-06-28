@@ -15,7 +15,7 @@
         <link rel="canonical" href="https://stahe.github.io/it-javaee-juin-2012/versione-8-porting-dellapplicazione-in-un-ambiente-spring--tomcat.html">
       
       
-        <link rel="prev" href="versione-7---applicazione-web-pam-multi-vistamulti-pagina.html">
+        <link rel="prev" href="versione-7---applicazione-web-pam-multi-vista--multi-pagina.html">
       
       
         <link rel="next" href="versione-9-implementazione-del-livello-web-con-primefaces.html">
@@ -29,7 +29,7 @@
     
     
       
-        <title>13. Versione 8: Porting dell'applicazione in un ambiente Spring / Tomcat - Introduzione a Java EE con l'IDE NetBeans e il server di applicazioni GlassFish</title>
+        <title>13. Versione 8: Porting dell’applicazione in un ambiente Spring / Tomcat - Introduzione a Java EE con l'IDE NetBeans e il server di applicazioni GlassFish</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              13. Versione 8: Porting dell'applicazione in un ambiente Spring / Tomcat
+              13. Versione 8: Porting dell’applicazione in un ambiente Spring / Tomcat
             
           </span>
         </div>
@@ -357,14 +359,14 @@
   
   
     <li class="md-nav__item">
-      <a href="strumenti-utilizzati-nel-presente-documento.html" class="md-nav__link">
+      <a href="gli-strumenti-del-documento.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. Strumenti utilizzati nel presente documento
+    3. Gli strumenti del documento
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="-e-jpa-una-panoramica.html" class="md-nav__link">
+      <a href="jpa--in-sintesi.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4.  e JPA: una panoramica
+    4. JPA : in sintesi
   
 
     
@@ -472,7 +474,7 @@
   <span class="md-ellipsis">
     
   
-    7. Versione 3: Porting dell'applicazione PAM su un server applicativo GlassFish
+    7. Versione 3: Porting dell’applicazione PAM su un server applicativo Glassfish
   
 
     
@@ -499,7 +501,7 @@
   <span class="md-ellipsis">
     
   
-    8. Versione 4 – Client/Server in un'architettura di servizi web
+    8. Versione 4 – client/server in un’architettura di servizi web
   
 
     
@@ -573,14 +575,14 @@
   
   
     <li class="md-nav__item">
-      <a href="versione-6---integrazione-del-livello-web-in-unarchitettura-jsfejb-a-tre-livelli.html" class="md-nav__link">
+      <a href="versione-6---integrazione-del-livello-web-in-unarchitettura-a-3-livelli-jsf--ejb.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. Versione 6 - Integrazione del livello web in un'architettura JSF/EJB a tre livelli
+    11. Versione 6 - Integrazione del livello web in un'architettura a 3 livelli JSF / EJB
   
 
     
@@ -600,14 +602,14 @@
   
   
     <li class="md-nav__item">
-      <a href="versione-7---applicazione-web-pam-multi-vistamulti-pagina.html" class="md-nav__link">
+      <a href="versione-7---applicazione-web-pam-multi-vista--multi-pagina.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Versione 7 - Applicazione web PAM multi-vista/multi-pagina
+    12. Versione 7 - Applicazione web PAM multi-vista / multi-pagina
   
 
     
@@ -643,7 +645,7 @@
   <span class="md-ellipsis">
     
   
-    13. Versione 8: Porting dell'applicazione in un ambiente Spring / Tomcat
+    13. Versione 8: Porting dell’applicazione in un ambiente Spring / Tomcat
   
 
     
@@ -671,7 +673,7 @@
   <span class="md-ellipsis">
     
   
-    14. Versione 9: Implementazione del livello web con PrimeFaces
+    14. Versione 9: Implementazione del livello web con Primefaces
   
 
     
@@ -701,44 +703,44 @@
 
 
 
-<p><a id="refheading344871813040411"></a></p>
-<h1 id="13-versione-8-porting-dellapplicazione-in-un-ambiente-spring-tomcat">13. <span style="color: #365f91">Versione 8: Porting dell&#x27;applicazione in un ambiente Spring / Tomcat</span></h1>
+<p><span id="refheading344871813040411" name="refheading344871813040411" class="odt-bookmark-anchor"></span></p>
+<h1 id="13-versione-8-porting-dellapplicazione-in-un-ambiente-spring-tomcat">13. <span style="color: #365f91">Versione 8: Porting dell’applicazione in un ambiente Spring / Tomcat</span></h1>
 <hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
-<p><strong>Domanda</strong><span style="color: #000000">: Seguendo l&#x27;esempio &quot;Sample Application – 02: rdvmedecins-jsf2-spring&quot; tratto da [</span><a href="http://tahe.developpez.com/java/primefaces"><u><span style="color: #0563c1">rif. 3</span></u></a><span style="color: #000000">], trasferire l&#x27;applicazione precedente in un ambiente Spring/Tomcat/Hibernate.</span></p>
+<p><strong>Domanda</strong><span style="color: #000000">: Seguendo l’esempio “Applicazione di esempio – 02: rdvmedecins-jsf2-spring” di [</span><a href="https://stahe.github.io/it-jsf2-pf-pfm-juin-2012/"><span style="color: #000080">ref3</span></a><span style="color: #000000">], trasferire l’applicazione precedente in un ambiente Spring / Tomcat / Hibernate.</span></p>
 <hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000F000000045E51CB947.png" width="168" height="48" style="display:inline-block; margin:4px;width:4.45cm;height:1.279cm;" class="odt-zoomable" data-zoom-src="images/10000000000000F000000045E51CB947.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000F000000045E51CB947.png" width="168" height="48" style="display:inline-block; margin:4px;width:4.45cm;height:1.281cm;" class="odt-zoomable" data-zoom-src="images/10000000000000F000000045E51CB947.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
 
 <p><span style="color: #000000">La nuova applicazione web è [mv-pam-jsf2-spring-multipages]. L&#x27;interfaccia web rimane invariata:</span></p>
 <p><img src="images/10000000000002200000011E684A0FF3.png" width="381" height="200" style="width:10.081cm;height:5.3cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002200000011E684A0FF3.png" /></p>
-<p><span style="color: #000000">Ecco un possibile approccio:</span></p>
+<p><span style="color: #000000">Ecco una possibile procedura:</span></p>
 <ul>
   <li><span style="color: #000000">creare un progetto Maven di tipo [Java Application] denominato [mv-pam-spring-metier],</span>
   </li>
   <li><span style="color: #000000">aggiungere le dipendenze necessarie,</span>
   </li>
-  <li><span style="color: #000000">copiare gli elementi dal precedente progetto EJB nel nuovo progetto Spring,</span>
+  <li><span style="color: #000000">copiare gli elementi del precedente progetto EJB nel nuovo progetto Spring,</span>
   </li>
-  <li><span style="color: #000000">correggere eventuali errori che compaiono nel progetto Spring,</span>
+  <li><span style="color: #000000">correggere gli errori che compaiono nel progetto Spring,</span>
   </li>
   <li><span style="color: #000000">creare il file [persistence.xml] che configura il livello JPA,</span>
   </li>
-  <li><span style="color: #000000">creare il file di configurazione Spring. A questo punto, il progetto [mv-pam-spring-metier] dovrebbe essere corretto. Immaginiamo un test JUnit che lo dimostri,</span>
+  <li><span style="color: #000000">creare il file di configurazione di Spring. A questo punto, il progetto [mv-pam-spring-metier] dovrebbe essere corretto. Immaginiamo un test JUnit che ne dimostri la correttezza,</span>
   </li>
-  <li><span style="color: #000000">crea un progetto Maven di tipo [Web Application],</span>
+  <li><span style="color: #000000">creare un progetto Maven di tipo [Web Application],</span>
   </li>
-  <li><span style="color: #000000">aggiungere le dipendenze necessarie (JSF e il livello [business]),</span>
+  <li><span style="color: #000000">aggiungere le dipendenze necessarie (JSF e il livello [métier]),</span>
   </li>
-  <li><span style="color: #000000">copiare gli elementi dal progetto JSF/EJB della versione precedente nel nuovo progetto JSF/Spring,</span>
+  <li><span style="color: #000000">copiare gli elementi del progetto JSF / EJB della versione precedente nel nuovo progetto JSF / Spring,</span>
   </li>
-  <li><span style="color: #000000">correggere eventuali errori che compaiono,</span>
+  <li><span style="color: #000000">correggere gli errori che compaiono,</span>
   </li>
-  <li><span style="color: #000000">copiare il file di configurazione Spring dal progetto [mv-pam-spring-metier] nel progetto web,</span>
+  <li><span style="color: #000000">copiare il file di configurazione di Spring dal progetto [mv-pam-spring-metier] nel progetto web,</span>
   </li>
-  <li><span style="color: #000000">aggiungere il codice al bean [ApplicationData] per istanziare i bean Spring,</span>
+  <li><span style="color: #000000">aggiungere al bean [ApplicationData] il codice che consente di istanziare i bean Spring,</span>
   </li>
   <li><span style="color: #000000">completare il file di configurazione [faces-config.xml],</span>
   </li>
-  <li><span style="color: #000000">Testare l&#x27;applicazione web.</span>
+  <li><span style="color: #000000">testare l&#x27;applicazione web.</span>
   </li>
 </ul>
 

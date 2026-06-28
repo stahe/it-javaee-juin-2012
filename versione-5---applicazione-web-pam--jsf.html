@@ -18,7 +18,7 @@
         <link rel="prev" href="introduzione-a-java-server-faces.html">
       
       
-        <link rel="next" href="versione-6---integrazione-del-livello-web-in-unarchitettura-jsfejb-a-tre-livelli.html">
+        <link rel="next" href="versione-6---integrazione-del-livello-web-in-unarchitettura-a-3-livelli-jsf--ejb.html">
       
       
         
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -357,14 +359,14 @@
   
   
     <li class="md-nav__item">
-      <a href="strumenti-utilizzati-nel-presente-documento.html" class="md-nav__link">
+      <a href="gli-strumenti-del-documento.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. Strumenti utilizzati nel presente documento
+    3. Gli strumenti del documento
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="-e-jpa-una-panoramica.html" class="md-nav__link">
+      <a href="jpa--in-sintesi.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4.  e JPA: una panoramica
+    4. JPA : in sintesi
   
 
     
@@ -472,7 +474,7 @@
   <span class="md-ellipsis">
     
   
-    7. Versione 3: Porting dell'applicazione PAM su un server applicativo GlassFish
+    7. Versione 3: Porting dell’applicazione PAM su un server applicativo Glassfish
   
 
     
@@ -499,7 +501,7 @@
   <span class="md-ellipsis">
     
   
-    8. Versione 4 – Client/Server in un'architettura di servizi web
+    8. Versione 4 – client/server in un’architettura di servizi web
   
 
     
@@ -609,7 +611,7 @@
   <a href="#101-architettura-dellapplicazione" class="md-nav__link">
     <span class="md-ellipsis">
       
-        10.1. Architettura dell&#x27;applicazione
+        10.1. Architettura dell’applicazione
       
     </span>
   </a>
@@ -617,10 +619,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#102-come-funziona-lapplicazione" class="md-nav__link">
+  <a href="#102-funzionamento-dellapplicazione" class="md-nav__link">
     <span class="md-ellipsis">
       
-        10.2. Come funziona l&#x27;applicazione
+        10.2. Funzionamento dell’applicazione
       
     </span>
   </a>
@@ -640,10 +642,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#1031-file-di-configurazione" class="md-nav__link">
+  <a href="#1031-i-file-di-configurazione" class="md-nav__link">
     <span class="md-ellipsis">
       
-        10.3.1. File di configurazione
+        10.3.1. I file di configurazione
       
     </span>
   </a>
@@ -684,10 +686,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#1035-il-livello-aziendale" class="md-nav__link">
+  <a href="#1035-il-livello-metier" class="md-nav__link">
     <span class="md-ellipsis">
       
-        10.3.5. Il livello [aziendale]
+        10.3.5. Il livello [métier]
       
     </span>
   </a>
@@ -712,10 +714,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#1041-passaggio-1" class="md-nav__link">
+  <a href="#1041-fase-1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        10.4.1. Passaggio 1
+        10.4.1. Fase 1
       
     </span>
   </a>
@@ -723,10 +725,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#1042-passaggio-2" class="md-nav__link">
+  <a href="#1042-fase-2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        10.4.2. Passaggio 2
+        10.4.2. Fase 2
       
     </span>
   </a>
@@ -734,10 +736,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#1043-passaggio-3" class="md-nav__link">
+  <a href="#1043-fase-3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        10.4.3. Passaggio 3
+        10.4.3. Fase 3
       
     </span>
   </a>
@@ -745,10 +747,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#1044-passaggio-4" class="md-nav__link">
+  <a href="#1044-fase-4" class="md-nav__link">
     <span class="md-ellipsis">
       
-        10.4.4. Passaggio 4
+        10.4.4. Fase 4
       
     </span>
   </a>
@@ -775,14 +777,14 @@
   
   
     <li class="md-nav__item">
-      <a href="versione-6---integrazione-del-livello-web-in-unarchitettura-jsfejb-a-tre-livelli.html" class="md-nav__link">
+      <a href="versione-6---integrazione-del-livello-web-in-unarchitettura-a-3-livelli-jsf--ejb.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. Versione 6 - Integrazione del livello web in un'architettura JSF/EJB a tre livelli
+    11. Versione 6 - Integrazione del livello web in un'architettura a 3 livelli JSF / EJB
   
 
     
@@ -802,14 +804,14 @@
   
   
     <li class="md-nav__item">
-      <a href="versione-7---applicazione-web-pam-multi-vistamulti-pagina.html" class="md-nav__link">
+      <a href="versione-7---applicazione-web-pam-multi-vista--multi-pagina.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Versione 7 - Applicazione web PAM multi-vista/multi-pagina
+    12. Versione 7 - Applicazione web PAM multi-vista / multi-pagina
   
 
     
@@ -836,7 +838,7 @@
   <span class="md-ellipsis">
     
   
-    13. Versione 8: Porting dell'applicazione in un ambiente Spring / Tomcat
+    13. Versione 8: Porting dell’applicazione in un ambiente Spring / Tomcat
   
 
     
@@ -863,7 +865,7 @@
   <span class="md-ellipsis">
     
   
-    14. Versione 9: Implementazione del livello web con PrimeFaces
+    14. Versione 9: Implementazione del livello web con Primefaces
   
 
     
@@ -893,50 +895,50 @@
 
 
 
-<p><a id="refheading87541112820228"></a></p>
+<p><span id="refheading87541112820228" name="refheading87541112820228" class="odt-bookmark-anchor"></span></p>
 <h1 id="10-versione-5-applicazione-web-pam-jsf">10. <span style="color: #365f91">Versione 5 - Applicazione Web PAM / JSF</span></h1>
-<p><a id="refheading87543112820228"></a></p>
-<h2 id="101-architettura-dellapplicazione">10.1. <span style="color: #4f81bd">Architettura dell&#x27;applicazione</span></h2>
+<p><span id="refheading87543112820228" name="refheading87543112820228" class="odt-bookmark-anchor"></span></p>
+<h2 id="101-architettura-dellapplicazione">10.1. <span style="color: #4f81bd">Architettura dell’applicazione</span></h2>
 <p>L&#x27;architettura dell&#x27;applicazione web PAM sarà la seguente:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000544000001171F339ED5.png" width="674" height="140" style="display:inline-block; margin:4px;width:17.833cm;height:3.692cm;" class="odt-zoomable" data-zoom-src="images/1000000000000544000001171F339ED5.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000544000001171F339ED5.png" width="674" height="140" style="display:inline-block; margin:4px;width:17.833cm;height:3.692cm;" class="odt-zoomable" data-zoom-src="images/1000000000000544000001171F339ED5.png" /></td></tr></table>
 
-<p>In questa versione, il server GlassFish ospiterà tutti i livelli dell&#x27;applicazione:</p>
+<p>In questa versione, il server Glassfish ospiterà tutti i livelli dell’applicazione:</p>
 <ul>
-  <li>il livello [web] è ospitato dal contenitore servlet del server (1 sotto)
+  <li>il livello [web] è ospitato dal contenitore di servlet del server (1 di seguito)
   </li>
-  <li>gli altri livelli [logica di business, DAO, JPA] sono ospitati dal contenitore EJB3 del server (2 sotto)
+  <li>gli altri livelli [metier, DAO, jpa] sono ospitati dal contenitore EJB3 del server (2 qui sotto)
   </li>
 </ul>
 
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000004CE000000B0EAA6A0E4.png" width="615" height="88" style="display:inline-block; margin:4px;width:16.272cm;height:2.328cm;" class="odt-zoomable" data-zoom-src="images/10000000000004CE000000B0EAA6A0E4.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004CE000000B0EAA6A0E4.png" width="615" height="88" style="display:inline-block; margin:4px;width:16.272cm;height:2.328cm;" class="odt-zoomable" data-zoom-src="images/10000000000004CE000000B0EAA6A0E4.png" /></td></tr></table>
 
-<p>I componenti [logica di business, DAO] dell&#x27;applicazione in esecuzione nel contenitore EJB3 sono già stati implementati nell&#x27;applicazione client/server discussa nella Sezione<a href="#serveur-ejb-sunas9"><u><span style="color: #0563c1"> 7.1</span></u></a>, che presentava la seguente architettura:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000050F0000012365A8B684.png" width="648" height="146" style="display:inline-block; margin:4px;width:17.133cm;height:3.851cm;" class="odt-zoomable" data-zoom-src="images/100000000000050F0000012365A8B684.png" /></td></tr></table>
+<p>Gli elementi [metier, DAO] dell’applicazione in esecuzione nel contenitore EJB3 sono già stati descritti nell’applicazione client/server analizzata nel paragrafo<a href="versione-3-porting-dellapplicazione-pam-su-un-server-applicativo-glassfish.html#serveur-ejb-sunas9"><u><span style="color: #0563c1"> 7.1</span></u></a>, la cui architettura era la seguente:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000050F0000012365A8B684.png" width="648" height="146" style="display:inline-block; margin:4px;width:17.133cm;height:3.851cm;" class="odt-zoomable" data-zoom-src="images/100000000000050F0000012365A8B684.png" /></td></tr></table>
 
-<p>I livelli [logica di business, DAO] giravano nel contenitore EJB3 del server GlassFish, mentre il livello [UI] girava in un&#x27;applicazione console o Swing su un&#x27;altra macchina:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000004E1000000BCC0FA4112.png" width="625" height="94" style="display:inline-block; margin:4px;width:16.524cm;height:2.487cm;" class="odt-zoomable" data-zoom-src="images/10000000000004E1000000BCC0FA4112.png" /></td></tr></table>
+<p>I livelli [metier, DAO] venivano eseguiti nel contenitore EJB3 del server Glassfish e il livello [ui] in un&#x27;applicazione console o Swing su un&#x27;altra macchina:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004E1000000BCC0FA4112.png" width="625" height="94" style="display:inline-block; margin:4px;width:16.524cm;height:2.487cm;" class="odt-zoomable" data-zoom-src="images/10000000000004E1000000BCC0FA4112.png" /></td></tr></table>
 
-<p>Nell&#x27;architettura della nuova applicazione:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000004DD000000AE898F8953.png" width="623" height="87" style="display:inline-block; margin:4px;width:16.471cm;height:2.302cm;" class="odt-zoomable" data-zoom-src="images/10000000000004DD000000AE898F8953.png" /></td></tr></table>
+<p>Nell’architettura della nuova applicazione:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004DD000000AE898F8953.png" width="623" height="87" style="display:inline-block; margin:4px;width:16.471cm;height:2.302cm;" class="odt-zoomable" data-zoom-src="images/10000000000004DD000000AE898F8953.png" /></td></tr></table>
 
-<p>è necessario scrivere solo il livello [web / jsf]. Gli altri livelli [business, DAO, JPA] sono già presenti.</p>
-<p>Nel documento [<a href="http://tahe.developpez.com/java/primefaces"><u><span style="color: #0563c1">rif. 3</span></u></a>] viene illustrato che un&#x27;applicazione web in cui il livello web è implementato con Java Server Faces presenta un&#x27;architettura simile alla seguente:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000046300000167CE12FF28.png" width="562" height="179" style="display:inline-block; margin:4px;width:14.857cm;height:4.748cm;" class="odt-zoomable" data-zoom-src="images/100000000000046300000167CE12FF28.png" /></td></tr></table>
+<p>è necessario scrivere solo il livello [web / jsf]. Gli altri livelli [metier, DAO, jpa] sono già disponibili.</p>
+<p>Nel documento [<a href="https://stahe.github.io/it-jsf2-pf-pfm-juin-2012/">ref3</a>], viene illustrato che un’applicazione web in cui il livello web è implementato con Java Server Faces presenta un’architettura simile alla seguente:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000046300000167CE12FF28.png" width="562" height="180" style="display:inline-block; margin:4px;width:14.857cm;height:4.75cm;" class="odt-zoomable" data-zoom-src="images/100000000000046300000167CE12FF28.png" /></td></tr></table>
 
-<p>Questa architettura implementa il <em>modello di progettazione</em> <strong>MVC</strong> (Model, View, Controller). L&#x27;elaborazione di una richiesta del client procede come segue:</p>
-<p>Se la richiesta viene effettuata utilizzando un <strong>GET</strong>, vengono eseguiti i due passaggi seguenti:</p>
+<p>Questa architettura implementa il <em>Design Pattern</em> <strong>MVC</strong> (Modello, Vista, Controller). L&#x27;elaborazione di una richiesta da parte di un client avviene nel modo seguente:</p>
+<p>Se la richiesta viene effettuata tramite un <strong>GET</strong>, vengono eseguiti i due passaggi seguenti:</p>
 <ol>
-  <li><b>richiesta </b>- il browser del client invia una richiesta al controller [<b>Faces Servlet</b>]. Il controller gestisce tutte le richieste dei client. È il punto di ingresso dell&#x27;applicazione. È la <b>C </b>in MVC.
+  <li><b>richiesta </b>- il browser del cliente invia una richiesta al controller [Faces Servlet]. Quest’ultimo gestisce tutte le richieste dei clienti. È il punto di ingresso dell’applicazione. È la <b>C </b>di MVC.
   </li>
-  <li><b>risposta </b>- il controller <b>C </b>istruisce la pagina JSF selezionata a eseguire il rendering. Questa è la vista, la <b>V </b>in MVC. La pagina JSF utilizza un modello <b>M </b>per inizializzare le parti dinamiche della risposta che deve inviare al client. Questo modello è una classe Java che può richiamare il livello [business] [4a] per fornire alla vista <b>V </b>i dati di cui ha bisogno.
+  <li><b>risposta </b>- il controller <b>C </b>richiede alla pagina JSF selezionata di essere visualizzata. Si tratta della vista, la <b>V </b>di MVC. La pagina JSF utilizza un modello <b>M </b>per inizializzare le parti dinamiche della risposta che deve inviare al cliente. Questo modello è una classe Java che può ricorrere al livello [métier] [4a] per fornire alla vista <b>V </b>i dati di cui ha bisogno.
   </li>
 </ol>
 
-<p>Se la richiesta viene effettuata tramite un <strong>POST</strong>, tra la richiesta e la risposta si verificano due passaggi aggiuntivi:</p>
+<p>Se la richiesta viene effettuata con un <strong>POST</strong>, tra la richiesta e la risposta si inseriscono due fasi aggiuntive:</p>
 <ol>
-  <li><b>richiesta </b>- il client browser effettua una richiesta al controller [<b>Faces Servlet</b>].
+  <li><b>richiesta </b>- il browser del cliente invia una richiesta al controller [Faces Servlet].
   </li>
-  <li><b>elaborazione </b>- il controller <b>C </b>elabora questa richiesta. Infatti, una richiesta POST è accompagnata da dati che devono essere elaborati. Per farlo, il controller è assistito da gestori di eventi specifici dell&#x27;applicazione [2a]. Questi gestori potrebbero richiedere il livello business [2b]. Il gestore di eventi potrebbe dover aggiornare alcuni modelli M [2c]. Una volta che la richiesta del client è stata elaborata, può innescare varie risposte. Un esempio classico è:
+  <li><b>elaborazione </b>- il controller <b>C </b>elabora questa richiesta. Infatti, una richiesta POST è accompagnata da dati che devono essere elaborati. A tal fine, il controller si avvale di gestori di eventi specifici dell’applicazione scritta [2a]. Tali gestori potrebbero aver bisogno del livello di business [2b]. Il gestore dell’evento potrebbe dover aggiornare alcuni modelli M [2c]. Una volta elaborata la richiesta del cliente, questa può generare diverse risposte. Un esempio classico è:
     <ul>
       <li>una pagina di errore se la richiesta non è stata elaborata correttamente
       </li>
@@ -946,112 +948,72 @@
   </li>
 </ol>
 
-<p>Il gestore di eventi restituisce al controller [Faces Servlet] un risultato di tipo stringa chiamato <strong>chiave di navigazione</strong>.</p>
-<ol>
-  <li><b>navigazione </b>- il controller seleziona la pagina JSF (= vista) da inviare al client. Questa selezione si basa sulla chiave di navigazione restituita dal gestore di eventi.
+<p>Il gestore di eventi restituisce al controller [Faces Servlet] un risultato di tipo stringa di caratteri denominata <strong>chiave di navigazione</strong>.</p>
+<ol start="40">
+  <li><b>navigazione </b>- il controller sceglie la pagina JSF (= vista) da inviare al cliente. Questa scelta viene effettuata in base alla chiave di navigazione restituita dal gestore di eventi.
   </li>
-  <li><b>risposta </b>- la pagina JSF selezionata invia la risposta al client. Utilizza il proprio modello <b>M </b>per inizializzare le parti dinamiche. Questo modello può anche richiamare il livello [business] [4a] per fornire alla pagina JSF i dati di cui ha bisogno.
+  <li><b>risposta </b>- la pagina JSF selezionata invierà la risposta al cliente. Essa utilizza il proprio modello <b>M </b>per inizializzare le parti dinamiche. Anche questo modello può ricorrere al livello [métier] [4a] per fornire alla pagina JSF i dati di cui ha bisogno.
   </li>
 </ol>
 
 <p>In un progetto JSF:</p>
 <ul>
-  <li>il controller <b>C </b>è il servlet [javax.faces.webapp.FacesServlet]. Si trova nella libreria [jsf-api.jar].
+  <li>il controller <b>C </b>è il servlet [javax.faces.webapp.FacesServlet]. Questo si trova nella libreria [jsf-api.jar].
   </li>
-  <li>Le viste <b>V </b>sono implementate dalle pagine JSF.
+  <li>le viste <b>V </b>sono implementate dalle pagine JSF.
   </li>
-  <li>I modelli <b>M </b>e <b>i gestori di eventi </b>sono implementati da classi Java spesso chiamate &quot;backing beans&quot;.
+  <li>i modelli <b>M </b>e i <b>gestori di eventi </b>sono implementati da classi Java spesso denominate «backing beans».
   </li>
-  <li>Nelle versioni JSF 1.x, le definizioni dei bean e le <b>regole per la navigazione </b>da una pagina all&#x27;altra sono definite nel file [faces-config.xml]. Esso contiene l&#x27;elenco delle viste e le regole per la transizione da una all&#x27;altra. A partire dalla versione 2 di JSF, le definizioni dei bean possono essere effettuate utilizzando annotazioni, e le transizioni tra le pagine possono essere codificate direttamente nel codice del bean.
+  <li>Nelle versioni JSF e 1.x, la definizione dei bean e le <b>regole di navigazione </b>da una pagina all&#x27;altra sono definite nel file [faces-config.xml]. In esso sono riportati l&#x27;elenco delle viste e le regole di transizione da una all&#x27;altra. A partire dalla versione JSF 2, le definizioni dei bean possono essere effettuate tramite annotazioni e le transizioni tra le pagine possono essere implementate &quot;in modo rigido&quot; nel codice dei bean.
   </li>
 </ul>
 
-<p><a id="refheading87545112820228"></a></p>
-<h2 id="102-come-funziona-lapplicazione">10.2. <span style="color: #4f81bd">Come funziona l&#x27;applicazione</span></h2>
-<p>Quando l&#x27;applicazione viene richiesta per la prima volta, appare la seguente pagina:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000004440000019A7707A90B.png" width="546" height="205" style="display:inline-block; margin:4px;width:14.446cm;height:5.424cm;" class="odt-zoomable" data-zoom-src="images/10000000000004440000019A7707A90B.png" /></td></tr></table>
+<p><span id="refheading87545112820228" name="refheading87545112820228" class="odt-bookmark-anchor"></span></p>
+<h2 id="102-funzionamento-dellapplicazione">10.2. <span style="color: #4f81bd">Funzionamento dell’applicazione</span></h2>
+<p>Quando l’applicazione viene richiamata per la prima volta, viene visualizzata la seguente pagina:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004440000019A7707A90B.png" width="546" height="205" style="display:inline-block; margin:4px;width:14.446cm;height:5.424cm;" class="odt-zoomable" data-zoom-src="images/10000000000004440000019A7707A90B.png" /></td></tr></table>
 
-<p>A questo punto si compila il modulo e si richiede lo stipendio:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000416000000E0656D40DC.png" width="523" height="112" style="display:inline-block; margin:4px;width:13.838cm;height:2.963cm;" class="odt-zoomable" data-zoom-src="images/1000000000000416000000E0656D40DC.png" /></td></tr></table>
+<p>Si compila quindi il modulo e si richiede lo stipendio:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000416000000E0656D40DC.png" width="523" height="112" style="display:inline-block; margin:4px;width:13.838cm;height:2.963cm;" class="odt-zoomable" data-zoom-src="images/1000000000000416000000E0656D40DC.png" /></td></tr></table>
 
-<p>Viene visualizzato il seguente risultato:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000408000003ADBE48828A.png" width="516" height="471" style="display:inline-block; margin:4px;width:13.653cm;height:12.45cm;" class="odt-zoomable" data-zoom-src="images/1000000000000408000003ADBE48828A.png" /></td></tr></table>
+<p>Si ottiene il seguente risultato:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000408000003ADBE48828A.png" width="516" height="471" style="display:inline-block; margin:4px;width:13.653cm;height:12.45cm;" class="odt-zoomable" data-zoom-src="images/1000000000000408000003ADBE48828A.png" /></td></tr></table>
 
-<p>Questa versione calcola uno stipendio fittizio. Non prestare attenzione al contenuto della pagina, ma piuttosto al suo layout. Quando clicchi sul pulsante [Reset], torni alla pagina [A].</p>
-<p>I dati inseriti in modo errato vengono segnalati, come mostrato nell&#x27;esempio seguente:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000446000000F985EF9422.png" width="547" height="124" style="display:inline-block; margin:4px;width:14.473cm;height:3.293cm;" class="odt-zoomable" data-zoom-src="images/1000000000000446000000F985EF9422.png" /></td></tr></table>
+<p>Questa versione calcola uno stipendio fittizio. Non bisogna prestare attenzione al contenuto della pagina, ma alla sua formattazione. Quando si utilizza il pulsante [Raz], si torna alla pagina [A].</p>
+<p>Gli inserimenti errati vengono segnalati, come mostra il seguente esempio:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000446000000F985EF9422.png" width="547" height="125" style="display:inline-block; margin:4px;width:14.473cm;height:3.295cm;" class="odt-zoomable" data-zoom-src="images/1000000000000446000000F985EF9422.png" /></td></tr></table>
 
-<p><a id="refheading87547112820228"></a></p>
+<p><span id="refheading87547112820228" name="refheading87547112820228" class="odt-bookmark-anchor"></span></p>
 <h2 id="103-il-progetto-netbeans">10.3. <span style="color: #4f81bd">Il progetto NetBeans</span></h2>
-<p>Realizzeremo una versione iniziale dell&#x27;applicazione in cui verrà simulato il livello [business]. Avremo la seguente architettura:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000003DD00000163BE3540CD.png" width="495" height="178" style="display:inline-block; margin:4px;width:13.085cm;height:4.697cm;" class="odt-zoomable" data-zoom-src="images/10000000000003DD00000163BE3540CD.png" /></td></tr></table>
+<p>Realizzeremo una prima versione dell’applicazione in cui verrà simulato il livello [métier]. Avremo la seguente architettura:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000003DD00000163BE3540CD.png" width="495" height="178" style="display:inline-block; margin:4px;width:13.085cm;height:4.697cm;" class="odt-zoomable" data-zoom-src="images/10000000000003DD00000163BE3540CD.png" /></td></tr></table>
 
-<p>Quando i gestori di eventi o i modelli richiedono dati al livello [business] [2b, 4a], questo fornirà loro dati fittizi. L&#x27;obiettivo è ottenere un livello web che risponda correttamente alle richieste degli utenti. Una volta raggiunto questo obiettivo, non resterà che installare il livello server sviluppato nella Sezione<a href="#serveur-ejb-sunas9"><u><span style="color: #0563c1"> 7.1</span></u></a>:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000047500000166CB22B6C6.png" width="571" height="179" style="display:inline-block; margin:4px;width:15.095cm;height:4.736cm;" class="odt-zoomable" data-zoom-src="images/100000000000047500000166CB22B6C6.png" /></td></tr></table>
+<p>Quando i gestori di eventi o i modelli richiederanno dati al livello [métier] [2b, 4a], quest’ultimo fornirà loro dati fittizi. L’obiettivo è ottenere un livello web che risponda correttamente alle richieste dell’utente. Una volta raggiunto questo obiettivo, non resterà che installare il livello server sviluppato nel paragrafo<a href="versione-3-porting-dellapplicazione-pam-su-un-server-applicativo-glassfish.html#serveur-ejb-sunas9"><u><span style="color: #0563c1"> 7.1</span></u></a>:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000047500000166CB22B6C6.png" width="571" height="179" style="display:inline-block; margin:4px;width:15.095cm;height:4.736cm;" class="odt-zoomable" data-zoom-src="images/100000000000047500000166CB22B6C6.png" /></td></tr></table>
 
 <p>Questa sarà la versione 2 della versione web della nostra applicazione PAM.</p>
-<p>Il progetto NetBeans per la versione 1 è il seguente progetto Maven:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000004EA00000268048BD977.png" width="629" height="308" style="display:inline-block; margin:4px;width:16.642cm;height:8.149cm;" class="odt-zoomable" data-zoom-src="images/10000000000004EA00000268048BD977.png" /></td></tr></table>
+<p>Il progetto NetBeans della versione 1 è il seguente progetto Maven:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004EA00000268048BD977.png" width="629" height="308" style="display:inline-block; margin:4px;width:16.642cm;height:8.149cm;" class="odt-zoomable" data-zoom-src="images/10000000000004EA00000268048BD977.png" /></td></tr></table>
 
 <ul>
   <li>in [1], i file di configurazione
   </li>
-  <li>in [2], le pagine XHTML e il foglio di stile
+  <li>in [2], le pagine in XHTML e il foglio di stile
   </li>
-  <li>in [3], le classi del livello [web]
+  <li>in [3], le classi del livello in [web]
   </li>
-  <li>in [4], gli oggetti scambiati tra il livello [web] e il livello [business], e il livello [business] stesso
+  <li>in [4], gli oggetti scambiati tra il livello [web] e il livello [métier] e lo stesso livello [métier]
   </li>
-  <li>in [5], il file dei messaggi per l&#x27;internazionalizzazione dell&#x27;applicazione
+  <li>in [5], il file dei messaggi per l’internazionalizzazione dell’applicazione
   </li>
   <li>in [6], le dipendenze dell&#x27;applicazione
   </li>
 </ul>
 
-<p>Esamineremo alcuni di questi elementi.</p>
-<p><a id="refheading87549112820228"></a></p>
-<h3 id="1031-file-di-configurazione">10.3.1. <span style="color: #4f81bd">File di configurazione</span></h3>
-<p>Il file [web.xml] è quello generato di default da NetBeans, insieme alla configurazione per una pagina di eccezione:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
-<span class="odt-code-line"><span class="odt-code-line-content">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#800080">&lt;beans</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">xmlns</span><span style="color:#800080">=&quot;</span><span style="color:#000080">http://www.springframework.org/schema/beans</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">xmlns:xsi</span><span style="color:#800080">=&quot;</span><span style="color:#000080">http://www.w3.org/2001/XMLSchema-instance</span><span style="color:#800080">&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-style:italic;color:#008080">       </span><span style="color:#808000">xmlns:tx</span><span style="color:#800080">=&quot;</span><span style="color:#000080">http://www.springframework.org/schema/tx</span><span style="color:#800080">&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-style:italic;color:#008080">       </span><span style="color:#808000">xmlns:jaxws</span><span style="color:#800080">=&quot;</span><span style="color:#000080">http://cxf.apache.org/jaxws</span><span style="color:#800080">&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-style:italic;color:#008080">       </span><span style="color:#808000">xsi:schemaLocation</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">http://www.springframework.org/schema/beans </span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-style:italic;color:#008080">       </span><span style="color:#0000ff">http://www.springframework.org/schema/beans/spring-beans-2.0.xsd </span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-style:italic;color:#008080">       </span><span style="color:#0000ff">http://www.springframework.org/schema/tx </span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-style:italic;color:#008080">       </span><span style="color:#0000ff">http://www.springframework.org/schema/tx/spring-tx-2.0.xsd</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-style:italic;color:#008080">       </span><span style="color:#0000ff">http://cxf.apache.org/jaxws</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-style:italic;color:#008080">       </span><span style="color:#0000ff">http://cxf.apache.org/schemas/jaxws.xsd</span><span style="color:#800080">&quot;&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- Apache CXF --&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;import</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">resource</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">classpath:META-INF/cxf/cxf.xml</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#800080">/&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;import</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">resource</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">classpath:META-INF/cxf/cxf-extension-soap.xml</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#800080">/&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;import</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">resource</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">classpath:META-INF/cxf/cxf-servlet.xml</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#800080">/&gt;</span><span style="color:#000000">  </span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- lower layers --&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;import</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">resource</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">classpath:spring-config-metier-dao.xml</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#800080">/&gt;</span><span style="color:#000000">  </span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- web service --&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;bean</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">id</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">wsMetier</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">class</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">pam.ws.PamWsMetier</span><span style="color:#800080">&quot;&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;property</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">metier</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">ref</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">metier</span><span style="color:#800080">&quot;/&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;/bean&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;jaxws:endpoint</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">id</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">wsmetier</span><span style="color:#800080">&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-style:italic;color:#008080">                  </span><span style="color:#808000">implementor</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">#wsMetier</span><span style="color:#800080">&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-style:italic;color:#008080">                  </span><span style="color:#808000">address</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">/metier</span><span style="color:#800080">&quot;&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;/jaxws:endpoint&gt;</span><span style="color:#000000">  </span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">&lt;/beans&gt;</span></span>
-</code></pre></div>
-
-<ul>
-  <li>riga 30: [index.html] è la pagina iniziale dell&#x27;applicazione
-  </li>
-  <li>righe 32–39: configurazione della pagina di eccezione
-  </li>
-</ul>
-
-<p>La pagina [exception.html] è tratta da [<strong>rif3</strong>]. Il suo codice è il seguente:</p>
+<p>Esaminiamo alcuni di questi elementi.</p>
+<p><span id="refheading87549112820228" name="refheading87549112820228" class="odt-bookmark-anchor"></span></p>
+<h3 id="1031-i-file-di-configurazione">10.3.1. <span style="color: #4f81bd">I file di configurazione</span></h3>
+<p>Il file [web.xml] è quello generato di default da NetBeans, con in più la configurazione di una pagina di eccezione:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-0-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-0-3"> 3</a></span>
@@ -1132,10 +1094,14 @@
 <a id="__codelineno-0-39" name="__codelineno-0-39"></a><span class="w">  </span><span class="nt">&lt;/error-page&gt;</span>
 <a id="__codelineno-0-40" name="__codelineno-0-40"></a><span class="nt">&lt;/web-app&gt;</span>
 </code></pre></div></td></tr></table></div>
-<p>Qualsiasi eccezione non gestita esplicitamente dal codice dell&#x27;applicazione web causerà la visualizzazione di una pagina simile a quella riportata di seguito:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000557000000CB293CCEBE.png" width="752" height="112" style="display:inline-block; margin:4px;width:19.89cm;height:2.955cm;" class="odt-zoomable" data-zoom-src="images/1000000000000557000000CB293CCEBE.png" /></td></tr></table>
+<ul>
+  <li>riga 30: [index.html] è la pagina iniziale dell’applicazione
+  </li>
+  <li>righe 32-39: configurazione della pagina di eccezione
+  </li>
+</ul>
 
-<p>Il file [faces-config.xml] sarà il seguente:</p>
+<p>La pagina [exception.html] deriva da [<a href="https://stahe.github.io/it-jsf2-pf-pfm-juin-2012/">ref3</a>]. Il suo codice è il seguente:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-1-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-1-3"> 3</a></span>
@@ -1192,17 +1158,10 @@
 <a id="__codelineno-1-27" name="__codelineno-1-27"></a><span class="w">  </span><span class="nt">&lt;/f:view&gt;</span>
 <a id="__codelineno-1-28" name="__codelineno-1-28"></a><span class="nt">&lt;/html&gt;</span>
 </code></pre></div></td></tr></table></div>
-<p>Si prega di tenere presente quanto segue:</p>
-<ul>
-  <li>Righe 9–14: il file [messages.properties] verrà utilizzato per l&#x27;internazionalizzazione della pagina. Sarà accessibile nelle pagine XHTML tramite la chiave <b>msg</b>.
-  </li>
-  <li>Riga 15: definisce il file [messages.properties] come fonte prioritaria per i messaggi di errore visualizzati dai tag &lt;h:messages&gt; e &lt;h:message&gt;. Ciò consente di sovrascrivere alcuni messaggi di errore JSF predefiniti. Questa funzionalità non viene utilizzata in questo contesto.
-  </li>
-</ul>
+<p>Qualsiasi eccezione non gestita esplicitamente dal codice dell&#x27;applicazione web provocherà la visualizzazione di una pagina simile a quella riportata di seguito:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000557000000CB293CCEBE.png" width="752" height="111" style="display:inline-block; margin:4px;width:19.89cm;height:2.949cm;" class="odt-zoomable" data-zoom-src="images/1000000000000557000000CB293CCEBE.png" /></td></tr></table>
 
-<p><a id="refheading87551112820228"></a></p>
-<h3 id="1032-il-foglio-di-stile">10.3.2. <span style="color: #4f81bd">Il foglio di stile</span></h3>
-<p>Il file [styles.css] è il seguente:</p>
+<p>Il file [faces-config.xml] sarà il seguente:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-2-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-2-3"> 3</a></span>
@@ -1237,49 +1196,56 @@
 <a id="__codelineno-2-16" name="__codelineno-2-16"></a><span class="w">  </span><span class="nt">&lt;/application&gt;</span>
 <a id="__codelineno-2-17" name="__codelineno-2-17"></a><span class="nt">&lt;/faces-config&gt;</span>
 </code></pre></div></td></tr></table></div>
-<p>Ecco alcuni esempi di codice JSF che utilizza questi stili:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">h:outputText </span><span style="color:#000000">value=</span><span style="color:#008080">&quot;#{msg[&#x27;form.infos.employee&#x27;]}&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000"> styleClass=</span><span style="color:#2a00ff">&quot;titleInfo&quot;</span><span style="color:#008080">/&gt;</span></span></span>
-</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000008E0000002277E3BCDE.png" width="99" height="24" style="display:inline-block; margin:4px;width:2.63cm;height:0.63cm;" class="odt-zoomable" data-zoom-src="images/100000000000008E0000002277E3BCDE.png" /></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">h:panelGrid </span><span style="color:#000000">columns=</span><span style="color:#2a00ff">&quot;3&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">rowClasses=</span><span style="color:#2a00ff">&quot;label,info&quot;</span><span style="color:#008080">&gt;</span></span></span>
-</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000E000000033B35F7138.png" width="157" height="36" style="display:inline-block; margin:4px;width:4.15cm;height:0.945cm;" class="odt-zoomable" data-zoom-src="images/10000000000000E000000033B35F7138.png" /></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">h:message </span><span style="color:#000000">for=</span><span style="color:#2a00ff">&quot;hoursWorked&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#2a00ff"> </span><span style="color:#000000">styleClass=</span><span style="color:#2a00ff">&quot;error&quot;</span><span style="color:#008080">/&gt;</span></span></span>
-</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000EC0000004B6A0B1910.png" width="165" height="52" style="display:inline-block; margin:4px;width:4.369cm;height:1.388cm;" class="odt-zoomable" data-zoom-src="images/10000000000000EC0000004B6A0B1910.png" /></td></tr></table>
+<p>Si notino i seguenti punti:</p>
+<ul>
+  <li>righe 9-14: il file [messages.properties] verrà utilizzato per l&#x27;internazionalizzazione delle pagine. Sarà accessibile nelle pagine XHTML tramite la chiave <b>msg</b>.
+  </li>
+  <li>riga 15: definisce il file [messages.properties] come file da consultare in via prioritaria per i messaggi di errore visualizzati dai tag &lt;h:messages&gt; e &lt;h:message&gt;. Ciò consente di ridefinire alcuni messaggi di errore predefiniti di JSF. Questa possibilità non viene utilizzata in questo caso.
+  </li>
+</ul>
 
-<p><a id="refheading87553112820228"></a></p>
-<h3 id="1033-il-file-dei-messaggi">10.3.3. <span style="color: #4f81bd">Il file dei messaggi</span></h3>
-<p>Il file dei messaggi [messages_fr.properties] è il seguente:</p>
+<p><span id="refheading87551112820228" name="refheading87551112820228" class="odt-bookmark-anchor"></span></p>
+<h3 id="1032-il-foglio-di-stile">10.3.2. <span style="color: #4f81bd">Il foglio di stile</span></h3>
+<p>Il file [styles.css] è il seguente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#3f7f7f">.libelle</span><span style="color:#000000">{</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">   </span><span style="color:#7f007f">background-color</span><span style="color:#000000">: </span><span style="color:#2a00e1">#ccffff</span><span style="color:#000000">;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">   background-color: #ccffff;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">   </span><span style="color:#7f007f">font-family</span><span style="color:#000000">: </span><span style="color:#2a00e1">&#x27;Times New Roman&#x27;,Times,serif</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">   </span><span style="color:#7f007f">font-size</span><span style="color:#000000">: </span><span style="color:#2a00e1">14px</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">   </span><span style="color:#7f007f">font-weight</span><span style="color:#000000">: </span><span style="color:#2a00e1">bold</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#3f7f7f">body</span><span style="color:#000000">{</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">   </span><span style="color:#7f007f">background-color</span><span style="color:#000000">: </span><span style="color:#2a00e1">#ffccff</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">   background-color: #ffccff</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#3f7f7f">.error</span><span style="color:#000000">{</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">   </span><span style="color:#7f007f">color</span><span style="color:#000000">: </span><span style="color:#2a00e1">#ff3333</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">   color: #ff3333</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#3f7f7f">.info</span><span style="color:#000000">{</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">   </span><span style="color:#7f007f">background-color</span><span style="color:#000000">: </span><span style="color:#2a00e1">#99cc00</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">   background-color: #99cc00</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#3f7f7f">.titreInfos</span><span style="color:#000000">{</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">   </span><span style="color:#7f007f">background-color</span><span style="color:#000000">: </span><span style="color:#2a00e1">#ffcc00</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">   background-color: #ffcc00</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>Questi messaggi vengono tutti utilizzati nella pagina [index.xhtml], ad eccezione di quelli nelle righe 11–15, che vengono utilizzati nella pagina [exception.xhtml].</p>
-<p><a id="refheading217526813040411"></a></p>
-<h3 id="1034-lambito-dei-bean">10.3.4. <span style="color: #4f81bd">L&#x27;ambito dei bean</span></h3>
-<p>Il bean [web.forms.Form] avrà un ambito <strong>di richiesta</strong>:</p>
+<p>Ecco alcuni esempi di codice JSF che utilizzano questi stili:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">h:outputText </span><span style="color:#7f007f">value</span><span style="color:#000000">=</span><span style="color:#008080">&quot;#{msg[&#x27;form.infos.employé&#x27;]}&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000"> </span><span style="color:#7f007f">styleClass</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;titreInfos&quot;</span><span style="color:#008080">/&gt;</span></span></span>
+</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000008E0000002277E3BCDE.png" width="99" height="24" style="display:inline-block; margin:4px;width:2.63cm;height:0.63cm;" class="odt-zoomable" data-zoom-src="images/100000000000008E0000002277E3BCDE.png" /></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">h:panelGrid </span><span style="color:#7f007f">columns</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;3&quot; </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#7f007f">rowClasses</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;libelle,info&quot;</span><span style="color:#008080">&gt;</span></span></span>
+</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000E000000033B35F7138.png" width="157" height="36" style="display:inline-block; margin:4px;width:4.15cm;height:0.94cm;" class="odt-zoomable" data-zoom-src="images/10000000000000E000000033B35F7138.png" /></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">h:message </span><span style="color:#7f007f">for</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;heuresTravaillées&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#2a00ff"> </span><span style="color:#7f007f">styleClass</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;error&quot;</span><span style="color:#008080">/&gt;</span></span></span>
+</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000EC0000004B6A0B1910.png" width="165" height="53" style="display:inline-block; margin:4px;width:4.369cm;height:1.39cm;" class="odt-zoomable" data-zoom-src="images/10000000000000EC0000004B6A0B1910.png" /></td></tr></table>
+
+<p><span id="refheading87553112820228" name="refheading87553112820228" class="odt-bookmark-anchor"></span></p>
+<h3 id="1033-il-file-dei-messaggi">10.3.3. <span style="color: #4f81bd">Il file dei messaggi</span></h3>
+<p>Il file dei messaggi [messages_fr.properties] è il seguente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">form.titre=</span><span style="color:#2a00ff">Feuille</span><span style="color:#000000"> </span><span style="color:#2a00ff">de</span><span style="color:#000000"> </span><span style="color:#2a00ff">salaire</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">form.comboEmployes.libell\u00e9=</span><span style="color:#2a00ff">Employ\u00e9</span></span></span>
@@ -1321,237 +1287,246 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">form.salaire.net=</span><span style="color:#2a00ff">Salaire</span><span style="color:#000000"> </span><span style="color:#2a00ff">net</span></span></span>
 </code></pre></div>
 
-<p>Il bean [web.utils.ChangeLocale] avrà ambito <strong>applicativo</strong>:</p>
+<p>Questi messaggi sono tutti utilizzati nella pagina [index.xhtml], ad eccezione di quelli delle righe 11-15, utilizzati nella pagina [exception.xhtml].</p>
+<p><span id="refheading217526813040411" name="refheading217526813040411" class="odt-bookmark-anchor"></span></p>
+<h3 id="1034-lambito-dei-bean">10.3.4. <span style="color: #4f81bd">L&#x27;ambito dei bean</span></h3>
+<p>Il bean [web.forms.Form] avrà un ambito <strong>«request</strong>»:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> java.io.Serializable;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> javax.faces.bean.ManagedBean;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> javax.faces.bean.RequestScoped;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#646464">@</span><span style="color:#000000">ManagedBean</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#646464">@</span><span style="color:#000000">RequestScoped</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Form </span><span style="font-weight:bold;color:#7f0055">implements</span><span style="color:#000000"> Serializable {</span></span></span>
 </code></pre></div>
 
-<p><a id="refheading87555112820228"></a></p>
-<h3 id="1035-il-livello-aziendale">10.3.5. <span style="color: #4f81bd">Il livello [aziendale]</span></h3>
-<p>Il livello [business] implementa la seguente interfaccia <em>IMetierLocal</em>:</p>
+<p>Il bean [web.utils.ChangeLocale] avrà un ambito <strong>«application</strong>»:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> web.utils;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> java.io.Serializable;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> javax.faces.bean.ManagedBean;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> javax.faces.bean.SessionScoped;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#646464">@</span><span style="color:#000000">ManagedBean</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#646464">@</span><span style="color:#000000">SessionScoped</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> ChangeLocale </span><span style="font-weight:bold;color:#7f0055">implements</span><span style="color:#000000"> Serializable{</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// page locale</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// la pagina locale</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> String locale=</span><span style="color:#2a00ff">&quot;fr&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> ChangeLocale() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> String setFrenchLocale(){</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    locale=</span><span style="color:#2a00ff">&quot;fr&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">null</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> String setEnglishLocale(){</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    locale=</span><span style="color:#2a00ff">&quot;en&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">null</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> String getLocale() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> locale;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">void</span><span style="color:#000000"> setLocale(String locale) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">this</span><span style="color:#000000">.locale = locale;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>Questa interfaccia è quella utilizzata nel lato server dell&#x27;applicazione client/server descritta nella Sezione<a href="#serveur-ejb-sunas9"><u><span style="color: #0563c1"> 7.1</span></u></a>.</p>
-<p>La classe <em>Business</em> che useremo per testare il livello [web] implementa questa interfaccia come segue:</p>
+<p><span id="refheading87555112820228" name="refheading87555112820228" class="odt-bookmark-anchor"></span></p>
+<h3 id="1035-il-livello-metier">10.3.5. <span style="color: #4f81bd"><strong>Il livello [métier]</strong></span></h3>
+<p>Il livello [métier] implementa la seguente interfaccia <em>IMetierLocal</em>:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> metier;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> java.util.List;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> javax.ejb.Local;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> jpa.Employe;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#646464">@</span><span style="color:#000000">Local</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">interface</span><span style="color:#000000"> IMetierLocal {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// get your payslip</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// ottenere la busta paga</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  FeuilleSalaire calculerFeuilleSalaire(String SS, </span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> nbHeuresTravaillées, </span><span style="font-weight:bold;color:#7f0055">int</span><span style="color:#000000"> nbJoursTravaillés );</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// list of employees</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// elenco dei dipendenti</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  List&lt;Employe&gt; findAllEmployes();</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>Lasciamo al lettore il compito di decifrare questo codice. Si noti il metodo utilizzato: per evitare di dover implementare la parte EJB dell&#x27;applicazione, simuliamo il livello [business]. Una volta verificata la correttezza del livello [web], potremo sostituirlo con il vero e proprio livello [business].</p>
-<p><a id="refheading87557112820228"></a></p>
-<h2 id="104-il-modulo-indexxhtml-e-il-relativo-modello-formjava">10.4. <span style="color: #4f81bd">Il modulo [index.xhtml] e il relativo modello [Form.java]</span></h2>
-<p>Ora creeremo la pagina XHTML del modulo e il suo modello.</p>
-<p><strong>Lettura consigliata</strong> in [<a href="http://tahe.developpez.com/java/primefaces"><u><span style="color: #0563c1">ref3</span></u></a>]: </p>
-<ul>
-  <li>Esempio #3 (mv-jsf2-03) per l&#x27;elenco dei tag che possono essere utilizzati in un modulo
-  </li>
-  <li>Esempio #4 (mv-jsf2-04) per gli elenchi a discesa popolati dal modello
-  </li>
-  <li>Esempio #6 (mv-jsf2-06) per la convalida degli input
-  </li>
-  <li>Esempio #7 (mv-jsf2-07) per la gestione del pulsante [Cancella]
-  </li>
-</ul>
-<p><a id="refheading87559112820228"></a></p>
-<h3 id="1041-passaggio-1">10.4.1. <span style="color: #4f81bd">Passaggio 1</span></h3>
-<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
-<p><strong>Domanda</strong>: Crea il modulo [index.xhtml] e il relativo modello [Form.java] necessari per visualizzare la seguente pagina:</p>
-<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000036F0000016EAB481B12.png" width="440" height="183" style="display:inline-block; margin:4px;width:11.629cm;height:4.842cm;" class="odt-zoomable" data-zoom-src="images/100000000000036F0000016EAB481B12.png" /></td></tr></table>
-
-<p>I componenti di input sono i seguenti:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>N.
-</code></pre></div>
-</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b>id</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b>Tipo JSF</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b>modello</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b>ruolo</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>1
-</code></pre></div>
-</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">comboEmployees</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">&lt;h:selectOneMenu&gt;</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">String comboEmployeesValue</div><div style="margin:0 0 0.5em 0">List&lt;Employee&gt; getEmployees()</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">contiene l&#x27;elenco dei dipendenti nel formato</div><div style="margin:0 0 0.5em 0"> &quot;nome cognome&quot;.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>2
-</code></pre></div>
-</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">oreLavorate</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">&lt;h:inputText&gt;</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">Stringa oreLavorate</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">numero di ore lavorate - numero reale</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>3
-</code></pre></div>
-</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">giorniLavorati</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">&lt;h:inputText&gt;</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">Stringa giorniLavorati</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">numero di giorni lavorati - numero intero</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>4
-</code></pre></div>
-</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">btnSalario</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">&lt;h:commandButton&gt;</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">avvia il calcolo dello stipendio</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>5
-</code></pre></div>
-</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">btnReset</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">&lt;h:commandButton&gt;</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">ripristina il modulo allo stato iniziale</div></td></tr></table>
-
-<ul>
-  <li>Il metodo <i>getEmployees </i>restituirà un elenco di dipendenti recuperati dal livello [business]. Gli oggetti visualizzati dalla casella combinata avranno l&#x27;attributo <b>itemValue </b>impostato sul numero di previdenza sociale del dipendente e l&#x27;attributo <b>itemLabel </b>impostato su una stringa composta dal nome e dal cognome del dipendente.
-  </li>
-  <li>I pulsanti [Salario] e [Cancella] non saranno collegati a gestori di eventi per il momento.
-  </li>
-  <li>Verrà verificata la validità dell&#x27;input.
-  </li>
-</ul>
-
-<p><img src="images/1000000000000284000000AF4366AC4B.png" width="451" height="123" style="width:11.929cm;height:3.242cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000284000000AF4366AC4B.png" /></p>
-<p>Prova questa versione. In particolare, verifica che gli errori di input vengano segnalati correttamente.</p>
-<p><strong>Nota</strong>: è importante che gli attributi <strong>ID</strong> dei componenti della pagina <strong>non contengano caratteri accentati</strong>. Con Glassfish 3.1.2, ciò causa il crash dell&#x27;applicazione.</p>
-<p><a id="refheading87561112820228"></a></p>
-<h3 id="1042-passaggio-2">10.4.2. <span style="color: #4f81bd">Passaggio 2</span></h3>
-<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
-<p><strong>Domanda</strong>: Completa il modulo [index.xhtml] e il relativo modello [Form.java] in modo che, una volta cliccato il pulsante [Salary], venga visualizzata la seguente pagina:</p>
-<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000387000001AB7EEDEDA2.png" width="452" height="214" style="display:inline-block; margin:4px;width:11.947cm;height:5.65cm;" class="odt-zoomable" data-zoom-src="images/1000000000000387000001AB7EEDEDA2.png" /></td></tr></table>
-
-<p>Il pulsante [Stipendio] sarà collegato al gestore di eventi <em>calculateSalary</em> del modello. Questo metodo utilizzerà il metodo <em>calculatePaystub</em> del livello [business]. Questa busta paga verrà generata per il dipendente selezionato in [1].</p>
-<p>Nel modello, la busta paga sarà rappresentata dal seguente campo privato:</p>
+<p>Questa interfaccia è quella utilizzata nella parte server dell&#x27;applicazione client/server descritta al paragrafo<a href="versione-3-porting-dellapplicazione-pam-su-un-server-applicativo-glassfish.html#serveur-ejb-sunas9"><u><span style="color: #0563c1"> 7.1</span></u></a>.</p>
+<p>La classe <em>Metier</em> che utilizzeremo per testare il livello [web] implementa questa interfaccia nel modo seguente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> metier;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Metier </span><span style="font-weight:bold;color:#7f0055">implements</span><span style="color:#000000"> IMetierLocal {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// employee dictionary indexed by n° SS</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// dizionario dei dipendenti indicizzato per numero SS</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> Map&lt;String,Employe&gt; hashEmployes=</span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> HashMap&lt;String,Employe&gt;();</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// list of employees </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// elenco dei dipendenti </span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> List&lt;Employe&gt; listEmployes;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// get your payslip</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// ottenere la busta paga</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> FeuilleSalaire calculerFeuilleSalaire(String SS,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> nbHeuresTravaillées, </span><span style="font-weight:bold;color:#7f0055">int</span><span style="color:#000000"> nbJoursTravaillés) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// we retrieve employee n° SS</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// si recupera il dipendente con n. SS</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    Employe e=hashEmployes.get(SS);</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// we make a fiictive payslip</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// si genera una busta paga fittizia</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> FeuilleSalaire(e,</span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Cotisation(3.49,6.15,9.39,7.88),</span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> ElementsSalaire(100,100,100,100,100));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// list of employees</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// elenco dei dipendenti</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> List&lt;Employe&gt; findAllEmployes() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">if</span><span style="color:#000000">(listEmployes==</span><span style="font-weight:bold;color:#7f0055">null</span><span style="color:#000000">){</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// create a list of two employees</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// creazione di un elenco di due dipendenti</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      listEmployes=</span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> ArrayList&lt;Employe&gt;();</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      listEmployes.add(</span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Employe(</span><span style="color:#2a00ff">&quot;254104940426058&quot;</span><span style="color:#000000">,</span><span style="color:#2a00ff">&quot;Jouveinal&quot;</span><span style="color:#000000">,</span><span style="color:#2a00ff">&quot;Marie&quot;</span><span style="color:#000000">,</span><span style="color:#2a00ff">&quot;5 rue des oiseaux&quot;</span><span style="color:#000000">,</span><span style="color:#2a00ff">&quot;St Corentin&quot;</span><span style="color:#000000">,</span><span style="color:#2a00ff">&quot;49203&quot;</span><span style="color:#000000">,</span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Indemnite(2,2.1,2.1,3.1,15)));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      listEmployes.add(</span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Employe(</span><span style="color:#2a00ff">&quot;260124402111742&quot;</span><span style="color:#000000">,</span><span style="color:#2a00ff">&quot;Laverti&quot;</span><span style="color:#000000">,</span><span style="color:#2a00ff">&quot;Justine&quot;</span><span style="color:#000000">,</span><span style="color:#2a00ff">&quot;La brûlerie&quot;</span><span style="color:#000000">,</span><span style="color:#2a00ff">&quot;St Marcel&quot;</span><span style="color:#000000">,</span><span style="color:#2a00ff">&quot;49014&quot;</span><span style="color:#000000">,</span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Indemnite(1,1.93,2,3,12)));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// employee dictionary indexed by n° SS</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// dizionario dei dipendenti indicizzato in base al n. SS</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="font-weight:bold;color:#7f0055">for</span><span style="color:#000000">(Employe e:listEmployes){</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        hashEmployes.put(e.getSS(),e);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// we return the list of employees</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// viene restituito l&#x27;elenco dei dipendenti</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> listEmployes;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>che dispone di metodi <em>get</em> e <em>set</em>.</p>
-<p>Per recuperare le informazioni contenute in questo oggetto, è possibile scrivere espressioni come la seguente nella pagina JSF:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-java">
+<p>Lasciamo al lettore il compito di decifrare questo codice. Si noti il metodo utilizzato: per evitare di dover implementare la parte EJB dell’applicazione, simuliamo il livello [métier]. Quando il livello [web] sarà dichiarato corretto, potremo sostituirlo con il vero livello [métier].</p>
+<p><span id="refheading87557112820228" name="refheading87557112820228" class="odt-bookmark-anchor"></span></p>
+<h2 id="104-il-modulo-indexxhtml-e-il-relativo-modello-formjava">10.4. <span style="color: #4f81bd">Il modulo [index.xhtml] e il relativo modello [Form.java]</span></h2>
+<p>Ora creiamo la pagina XHTML del modulo e il relativo modello.</p>
+<p><strong>Letture consigliate</strong> in [<a href="https://stahe.github.io/it-jsf2-pf-pfm-juin-2012/">ref3</a>]: </p>
+<ul>
+  <li>esempio n. 3 (mv-jsf2-03) per l’elenco dei tag utilizzabili in un modulo
+  </li>
+  <li>esempio n. 4 (mv-jsf2-04) per gli elenchi a discesa popolati dal modello
+  </li>
+  <li>esempio n. 6 (mv-jsf2-06) per la convalida dei dati inseriti
+  </li>
+  <li>esempio n. 7 (mv-jsf2-07) per la gestione del pulsante [Raz]
+  </li>
+</ul>
+
+<p><span id="refheading87559112820228" name="refheading87559112820228" class="odt-bookmark-anchor"></span></p>
+<h3 id="1041-fase-1">10.4.1. <span style="color: #4f81bd">Fase 1</span></h3>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
+<p><strong>Domanda</strong>: Creare il modulo [index.xhtml] e il relativo modello [Form.java] necessari per ottenere la pagina seguente:</p>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000036F0000016EAB481B12.png" width="440" height="183" style="display:inline-block; margin:4px;width:11.629cm;height:4.842cm;" class="odt-zoomable" data-zoom-src="images/100000000000036F0000016EAB481B12.png" /></td></tr></table>
+
+<p>I componenti di immissione dati sono i seguenti:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>n°
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>id</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>tipo JSF</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>modello</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>ruolo</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>1
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">comboEmployes</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">&lt;h:selectOneMenu&gt;</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Stringa comboEmployesValue</div><div style="margin:0 0 0.5em 0">List&lt;Dipendente&gt; getEmployes()</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">contiene l&#x27;elenco dei dipendenti nel formato</div><div style="margin:0 0 0.5em 0"> &quot;nome cognome&quot;.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>2
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">heuresTravaillees</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">&lt;h:inputText&gt;</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Stringa heuresTravaillées</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">numero di ore lavorate - numero effettivo</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>3
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">joursTravailles</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">&lt;h:inputText&gt;</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Stringa joursTravaillés</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">numero di giorni lavorati - numero intero</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>4
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">btnSalaire</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">&lt;h:commandButton&gt;</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">avvia il calcolo dello stipendio</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>5
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">btnRaz</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">&lt;h:commandButton&gt;</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">ripristina il modulo allo stato iniziale</div></td></tr></table>
+
+<ul>
+  <li>il metodo <i>getEmployes </i>restituirà un elenco di dipendenti che otterrà dal livello [métier]. Gli oggetti visualizzati dal menu a tendina avranno come attributo <b>itemValue </b>il numero SS del dipendente e, come attributo <b>itemLabel</b>, una stringa composta dal nome e dal cognome del dipendente.
+  </li>
+  <li>I pulsanti [Salaire] e [Raz] non saranno per il momento collegati a gestori di eventi.
+  </li>
+  <li>Verrà verificata la validità dei dati inseriti.
+  </li>
+</ul>
+
+<p><img src="images/1000000000000284000000AF4366AC4B.png" width="451" height="122" style="width:11.929cm;height:3.24cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000284000000AF4366AC4B.png" /></p>
+<p>Provate questa versione. Verificate in particolare che gli errori di inserimento vengano segnalati correttamente.</p>
+<p><strong>Nota</strong>: è importante che gli attributi <strong>id</strong> dei componenti della pagina <strong>non contengano caratteri accentati</strong>. Con Glassfish 3.1.2, ciò causa il crash dell&#x27;applicazione.</p>
+<p><span id="refheading87561112820228" name="refheading87561112820228" class="odt-bookmark-anchor"></span></p>
+<h3 id="1042-fase-2">10.4.2. <span style="color: #4f81bd">Fase 2</span></h3>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
+<p><strong>Domanda</strong>: compilare il modulo [index.xhtml] e il relativo modello [Form.java] per ottenere la pagina seguente una volta cliccato il pulsante [Salaire]:</p>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000387000001AB7EEDEDA2.png" width="452" height="214" style="display:inline-block; margin:4px;width:11.947cm;height:5.65cm;" class="odt-zoomable" data-zoom-src="images/1000000000000387000001AB7EEDEDA2.png" /></td></tr></table>
+
+<p>Il pulsante [Salaire] sarà collegato al gestore di eventi <em>calculerSalaire</em> del modello. Questo metodo utilizzerà il metodo <em>calculerFeuilleSalaire</em> del livello [métier]. Questa busta paga verrà generata per il dipendente selezionato in [1].</p>
+<p>Nel modello, la busta paga sarà rappresentata dal seguente campo privato:</p>
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> FeuilleSalaire feuilleSalaire;</span></span></span>
 </code></pre></div>
 
-<p>L&#x27;espressione nell&#x27;attributo <strong>value</strong> verrà valutata come segue:</p>
-<p><em>[form].getPayrollSheet().getEmployee().getName()</em> dove [form] rappresenta un&#x27;istanza della classe [Form.java]. Il lettore può verificare che i metodi <em>get</em> qui utilizzati esistano effettivamente nelle classi [Form], [PayrollSheet] e [Employee], rispettivamente. Se così non fosse, verrebbe generata un&#x27;eccezione durante la valutazione dell&#x27;espressione.</p>
-<p>Prova questa nuova versione.</p>
-<p><a id="refheading87563112820228"></a></p>
-<h3 id="1043-passaggio-3">10.4.3. <span style="color: #4f81bd"><strong><span style="color: #4f81bd">Passaggio 3</span></strong></span></h3>
-<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
-<p><strong>Domanda</strong>: Completa il modulo [index.xhtml] e il relativo modello [Form.java] per ottenere le seguenti informazioni aggiuntive:</p>
-<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000002D80000020845D4ACF3.png" width="364" height="260" style="display:inline-block; margin:4px;width:9.631cm;height:6.879cm;" class="odt-zoomable" data-zoom-src="images/10000000000002D80000020845D4ACF3.png" /></td></tr></table>
-
-<p>Seguiremo lo stesso approccio di prima. Ad esempio, c&#x27;è un problema con il simbolo della valuta euro che si trova in [1]. In un&#x27;applicazione internazionalizzata, sarebbe preferibile utilizzare il formato di visualizzazione e il simbolo della valuta della <em>lingua</em> selezionata (en, de, fr, ...). Ciò può essere ottenuto come segue:</p>
+<p>dotato dei metodi <em>get</em> e <em>set</em>.</p>
+<p>Per ottenere le informazioni contenute in questo oggetto, nella pagina JSF sarà possibile inserire espressioni come la seguente:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">h:outputText </span><span style="color:#7f007f">value</span><span style="color:#000000">=</span>&quot;#{form.feuilleSalaire.employe.nom}&quot;<span style="color:#008080">/&gt;</span></span></span>
 </code></pre></div>
 
-<p>Avremmo potuto scrivere:</p>
+<p>L&#x27;espressione dell&#x27;attributo <strong>&quot;value&quot;</strong> verrà valutata come segue:</p>
+<p><em>[form].getFeuilleSalaire().getEmploye().getNom(),</em> dove [form] rappresenta un&#x27;istanza della classe [Form.java]. Il lettore potrà verificare che i metodi <em>get</em> qui utilizzati esistano effettivamente, rispettivamente, nelle classi [Form], [FeuilleSalaire] e [Employe]. Se così non fosse, verrebbe generata un&#x27;eccezione durante la valutazione dell&#x27;espressione.</p>
+<p>Provate questa nuova versione.</p>
+<p><span id="refheading87563112820228" name="refheading87563112820228" class="odt-bookmark-anchor"></span></p>
+<h3 id="1043-fase-3">10.4.3. <span style="color: #4f81bd">Fase 3</span></h3>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
+<p><strong>Domanda</strong>: compilare il modulo [index.xhtml] e il relativo modello [Form.java] per ottenere le seguenti informazioni aggiuntive:</p>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000002D80000020845D4ACF3.png" width="364" height="260" style="display:inline-block; margin:4px;width:9.631cm;height:6.879cm;" class="odt-zoomable" data-zoom-src="images/10000000000002D80000020845D4ACF3.png" /></td></tr></table>
+
+<p>Si seguirà la stessa procedura di prima. C&#x27;è una difficoltà con il simbolo monetario dell&#x27;euro che si trova, ad esempio, in [1]. Nel contesto di un&#x27;applicazione internazionalizzata, sarebbe preferibile disporre del formato di visualizzazione e del simbolo monetario del <em>locale</em> utilizzato (en, de, fr, ...). Ciò può essere ottenuto nel modo seguente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">          </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">h:outputFormat </span><span style="color:#7f007f">value</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;{0,number,currency}&quot;</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">f:param </span><span style="color:#7f007f">value</span><span style="color:#000000">=</span>&quot;#{form.feuilleSalaire.employe.indemnite.entretienJour}&quot;<span style="color:#008080">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">h:outputFormat</span><span style="color:#008080">&gt;</span></span></span>
 </code></pre></div>
 
-<p>ma con le impostazioni locali <em>en_GB</em> (inglese britannico), l&#x27;importo verrebbe comunque visualizzato in euro quando invece dovrebbe essere in sterline (£). Il tag &lt;<strong>h:outputFormat</strong>&gt; consente di visualizzare le informazioni in base alle <em>impostazioni locali</em> della pagina JSF visualizzata:</p>
+<p>Si sarebbe potuto scrivere:</p>
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">          </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">h:outputText </span><span style="color:#7f007f">value</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;#{form.feuilleSalaire.employe.indemnite.entretienJour} </span><span style="color:#2a00ff">є</span><span style="color:#2a00ff">&quot;</span><span style="color:#008080">&gt;</span></span></span>
+</code></pre></div>
+
+<p>ma con l&#x27;impostazione locale <em>en_GB</em> (inglese GB) si continuerebbe ad avere una visualizzazione in euro, mentre si dovrebbe utilizzare la sterlina £. Il tag &lt;<strong>h:outputFormat</strong>&gt; consente di visualizzare informazioni in base alla <em>locale</em> della pagina JSF visualizzata:</p>
 <ul>
-  <li>riga 1: visualizza il parametro {0}, che è un numero che rappresenta un importo monetario
+  <li>riga 1: visualizza il parametro {0}, che è un numero (number) che rappresenta una somma di denaro (currency)
   </li>
-  <li>riga 2: il tag &lt;<b>f:param</b>&gt; assegna un valore al parametro {0}. Un secondo tag &lt;f:param&gt; assegnerebbe un valore al parametro denominato {1}, e così via.
+  <li>riga 2: il tag &lt;<b>f:param</b>&gt; assegna un valore al parametro {0}. Un secondo tag &lt;f:param&gt; assegnerebbe un valore al parametro indicato con {1} e così via.
   </li>
 </ul>
 
-<p><a id="refheading87565112820228"></a></p>
-<h3 id="1044-passaggio-4">10.4.4. <span style="color: #4f81bd"><strong><span style="color: #4f81bd">Passaggio 4</span></strong></span></h3>
-<p><strong>Lettura consigliata</strong>: Esempio #7 (mv-jsf2-07) in [<a href="http://tahe.developpez.com/java/primefaces"><u><span style="color: #0563c1">ref3</span></u></a>].</p>
+<p><span id="refheading87565112820228" name="refheading87565112820228" class="odt-bookmark-anchor"></span></p>
+<h3 id="1044-fase-4">10.4.4. <span style="color: #4f81bd"><strong>Fase 4</strong></span></h3>
+<p><strong>Letture consigliate</strong>: esempio n. 7 (mv-jsf2-07) in [<a href="https://stahe.github.io/it-jsf2-pf-pfm-juin-2012/">ref3</a>].</p>
 <hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
-<p><strong>Domanda</strong>: Completa il modulo [index.xhtml] e il relativo modello [Form.java] per gestire il pulsante [Reset].</p>
+<p><strong>Domanda</strong>: completare il modulo [index.xhtml] e il relativo modello [Form.java] per gestire il pulsante [Raz].</p>
 <hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
-<p>Il pulsante [Reset] riporta il modulo allo stato in cui si trovava quando è stato richiesto per la prima volta tramite una richiesta GET. Ci sono diverse difficoltà in questo caso. Alcune sono state spiegate in [<strong>rif3</strong>].</p>
-<p>Il modulo restituito dal pulsante [Raz] non è il modulo completo, ma solo la parte in cui <em>sono stati inseriti dei dati</em>:</p>
-<p><img src="images/100000000000027D0000010C4BD4E908.png" width="446" height="188" style="width:11.8cm;height:4.965cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000027D0000010C4BD4E908.png" /></p>
-<p>Questo risultato può essere ottenuto utilizzando un tag &lt;<strong>f:subview</strong>&gt; come segue:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">          </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">h:outputText </span><span style="color:#7f007f">value</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;#{form.feuilleSalaire.employe.indemnite.entretienJour} є&quot;</span><span style="color:#008080">&gt;</span></span></span>
-</code></pre></div>
-
-<p>Il tag &lt;<strong>f:subview</strong>&gt; racchiude l&#x27;intera porzione del modulo che può essere visualizzata o nascosta. Qualsiasi componente può essere visualizzato o nascosto utilizzando l&#x27;attributo <strong>rendered</strong>. Se <em>rendered=&quot;true&quot;</em>, il componente viene visualizzato; se <em>rendered=&quot;false&quot;</em>, non viene visualizzato. Se l&#x27;attributo <em>rendered</em> prende il suo valore dal modello, la visualizzazione del componente può essere controllata a livello di programmazione.</p>
-<p>Nell&#x27;esempio sopra riportato, controlleremo la visualizzazione della vista <em>viewInfos</em> utilizzando il seguente campo:</p>
+<p>Il pulsante [Raz] riporta il modulo allo stato in cui si trovava quando è stato richiesto per la prima volta tramite un GET. Ci sono diverse difficoltà in questo caso. Alcune sono state spiegate in [<a href="https://stahe.github.io/it-jsf2-pf-pfm-juin-2012/">ref3</a>].</p>
+<p>Il modulo restituito dal pulsante [Raz] non è l&#x27;intero modulo, ma solo la parte <em>saisie</em> di esso:</p>
+<p><img src="images/100000000000027D0000010C4BD4E908.png" width="446" height="187" style="width:11.8cm;height:4.96cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000027D0000010C4BD4E908.png" /></p>
+<p>Questo risultato può essere ottenuto utilizzando un tag &lt;<strong>f:subview</strong>&gt; nel modo seguente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">f:subview </span><span style="color:#7f007f">id</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;viewInfos&quot; </span><span style="color:#7f007f">rendered</span><span style="color:#000000">=</span>&quot;#{form.viewInfosIsRendered}&quot;<span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">... la partie du formulaire qu&#x27;on veut pouvoir ne pas afficher</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">f:subview</span><span style="color:#008080">&gt;</span></span></span>
 </code></pre></div>
 
-<p>insieme ai relativi metodi <em>get</em> e <em>set</em>. I metodi che gestiscono i clic sui pulsanti [Salario] e [Cancella] aggiorneranno questo valore booleano a seconda che la vista <em>viewInfos</em> debba essere visualizzata o meno.</p>
+<p>Il tag &lt;<strong>f:subview</strong>&gt; racchiude l&#x27;intera parte del modulo che può essere visualizzata o nascosta. Qualsiasi componente può essere visualizzato o nascosto tramite l&#x27;attributo <strong>rendered</strong>. Se <em>rendered=&quot;true&quot;</em>, il componente viene visualizzato; se <em>rendered=&quot;false&quot;</em>, non viene visualizzato. Se l’attributo <em>rendered</em> assume un valore nel modello, la visualizzazione del componente può essere controllata a livello di programma.</p>
+<p>Nell’esempio sopra riportato, la visualizzazione della vista <em>viewInfos</em> verrà controllata tramite il seguente campo:</p>
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">boolean</span><span style="color:#000000"> </span><span style="color:#0000c0">viewInfosIsRendered</span><span style="color:#000000">;</span></span></span>
+</code></pre></div>
+
+<p>insieme ai relativi metodi <em>get</em> e <em>set</em>. I metodi che gestiscono i clic sui pulsanti [Salaire] e [Raz] aggiorneranno questo valore booleano a seconda che la vista <em>viewInfos</em> debba essere visualizzata o meno.</p>
 
 
 

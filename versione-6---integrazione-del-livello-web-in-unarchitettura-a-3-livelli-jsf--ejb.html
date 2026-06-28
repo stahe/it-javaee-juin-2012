@@ -12,13 +12,13 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/it-javaee-juin-2012/versione-6---integrazione-del-livello-web-in-unarchitettura-jsfejb-a-tre-livelli.html">
+        <link rel="canonical" href="https://stahe.github.io/it-javaee-juin-2012/versione-6---integrazione-del-livello-web-in-unarchitettura-a-3-livelli-jsf--ejb.html">
       
       
         <link rel="prev" href="versione-5---applicazione-web-pam--jsf.html">
       
       
-        <link rel="next" href="versione-7---applicazione-web-pam-multi-vistamulti-pagina.html">
+        <link rel="next" href="versione-7---applicazione-web-pam-multi-vista--multi-pagina.html">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>11. Versione 6 - Integrazione del livello web in un'architettura JSF/EJB a tre livelli - Introduzione a Java EE con l'IDE NetBeans e il server di applicazioni GlassFish</title>
+        <title>11. Versione 6 - Integrazione del livello web in un'architettura a 3 livelli JSF / EJB - Introduzione a Java EE con l'IDE NetBeans e il server di applicazioni GlassFish</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#11-versione-6-integrazione-del-livello-web-in-unarchitettura-jsfejb-a-tre-livelli" class="md-skip">
+        <a href="#11-versione-6-integrazione-del-livello-web-in-unarchitettura-a-3-livelli-jsf-ejb" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              11. Versione 6 - Integrazione del livello web in un'architettura JSF/EJB a tre livelli
+              11. Versione 6 - Integrazione del livello web in un'architettura a 3 livelli JSF / EJB
             
           </span>
         </div>
@@ -357,14 +359,14 @@
   
   
     <li class="md-nav__item">
-      <a href="strumenti-utilizzati-nel-presente-documento.html" class="md-nav__link">
+      <a href="gli-strumenti-del-documento.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. Strumenti utilizzati nel presente documento
+    3. Gli strumenti del documento
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="-e-jpa-una-panoramica.html" class="md-nav__link">
+      <a href="jpa--in-sintesi.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4.  e JPA: una panoramica
+    4. JPA : in sintesi
   
 
     
@@ -472,7 +474,7 @@
   <span class="md-ellipsis">
     
   
-    7. Versione 3: Porting dell'applicazione PAM su un server applicativo GlassFish
+    7. Versione 3: Porting dell’applicazione PAM su un server applicativo Glassfish
   
 
     
@@ -499,7 +501,7 @@
   <span class="md-ellipsis">
     
   
-    8. Versione 4 – Client/Server in un'architettura di servizi web
+    8. Versione 4 – client/server in un’architettura di servizi web
   
 
     
@@ -589,7 +591,7 @@
   <span class="md-ellipsis">
     
   
-    11. Versione 6 - Integrazione del livello web in un'architettura JSF/EJB a tre livelli
+    11. Versione 6 - Integrazione del livello web in un'architettura a 3 livelli JSF / EJB
   
 
     
@@ -600,14 +602,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="versione-6---integrazione-del-livello-web-in-unarchitettura-jsfejb-a-tre-livelli.html" class="md-nav__link md-nav__link--active">
+      <a href="versione-6---integrazione-del-livello-web-in-unarchitettura-a-3-livelli-jsf--ejb.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. Versione 6 - Integrazione del livello web in un'architettura JSF/EJB a tre livelli
+    11. Versione 6 - Integrazione del livello web in un'architettura a 3 livelli JSF / EJB
   
 
     
@@ -636,7 +638,7 @@
   <a href="#111-architettura-dellapplicazione" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.1. Architettura dell&#x27;applicazione
+        11.1. Architettura dell’applicazione
       
     </span>
   </a>
@@ -644,10 +646,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#112-il-progetto-netbeans-per-il-livello-web" class="md-nav__link">
+  <a href="#112-il-progetto-netbeans-del-livello-web" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.2. Il progetto NetBeans per il livello web
+        11.2. Il progetto NetBeans del livello web
       
     </span>
   </a>
@@ -655,10 +657,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#113-il-progetto-netbeans-per-lapplicazione-aziendale" class="md-nav__link">
+  <a href="#113-il-progetto-netbeans-dellapplicazione-aziendale" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.3. Il progetto NetBeans per l&#x27;applicazione aziendale
+        11.3. Il progetto NetBeans dell’applicazione aziendale
       
     </span>
   </a>
@@ -680,14 +682,14 @@
   
   
     <li class="md-nav__item">
-      <a href="versione-7---applicazione-web-pam-multi-vistamulti-pagina.html" class="md-nav__link">
+      <a href="versione-7---applicazione-web-pam-multi-vista--multi-pagina.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Versione 7 - Applicazione web PAM multi-vista/multi-pagina
+    12. Versione 7 - Applicazione web PAM multi-vista / multi-pagina
   
 
     
@@ -714,7 +716,7 @@
   <span class="md-ellipsis">
     
   
-    13. Versione 8: Porting dell'applicazione in un ambiente Spring / Tomcat
+    13. Versione 8: Porting dell’applicazione in un ambiente Spring / Tomcat
   
 
     
@@ -741,7 +743,7 @@
   <span class="md-ellipsis">
     
   
-    14. Versione 9: Implementazione del livello web con PrimeFaces
+    14. Versione 9: Implementazione del livello web con Primefaces
   
 
     
@@ -771,69 +773,61 @@
 
 
 
-<p><a id="refheading87567112820228"></a>
-<a id="integration-jsf-ejb-1"></a></p>
-<h1 id="11-versione-6-integrazione-del-livello-web-in-unarchitettura-jsfejb-a-tre-livelli">11. <span style="color: #365f91">Versione 6 - Integrazione del livello web in un&#x27;architettura JSF/EJB a tre livelli</span></h1>
-<p><a id="refheading87569112820228"></a></p>
-<h2 id="111-architettura-dellapplicazione">11.1. <span style="color: #4f81bd">Architettura dell&#x27;applicazione</span></h2>
-<p>L&#x27;architettura della precedente applicazione web era la seguente:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000003DE0000015FF05E684A.png" width="495" height="175" style="display:inline-block; margin:4px;width:13.097cm;height:4.643cm;" class="odt-zoomable" data-zoom-src="images/10000000000003DE0000015FF05E684A.png" /></td></tr></table>
+<p><span id="refheading87567112820228" name="refheading87567112820228" class="odt-bookmark-anchor"></span>
+<span id="integration-jsf-ejb-1" name="integration-jsf-ejb-1" class="odt-bookmark-anchor"></span></p>
+<h1 id="11-versione-6-integrazione-del-livello-web-in-unarchitettura-a-3-livelli-jsf-ejb">11. <span style="color: #365f91"><strong>Versione 6 -</strong> <strong>Integrazione del livello web in un&#x27;architettura a 3 livelli JSF / EJB</strong></span></h1>
+<p><span id="refheading87569112820228" name="refheading87569112820228" class="odt-bookmark-anchor"></span></p>
+<h2 id="111-architettura-dellapplicazione">11.1. <span style="color: #4f81bd">Architettura dell’applicazione</span></h2>
+<p>L&#x27;architettura dell&#x27;applicazione web precedente era la seguente:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000003DE0000015FF05E684A.png" width="495" height="176" style="display:inline-block; margin:4px;width:13.097cm;height:4.644cm;" class="odt-zoomable" data-zoom-src="images/10000000000003DE0000015FF05E684A.png" /></td></tr></table>
 
-<p>Sostituiamo il livello [business] simulato con i livelli [business, DAO, JPA] implementati dagli EJB nella Sezione<a href="#serveur-ejb-sunas9"><u><span style="color: #0563c1"> 7.1</span></u></a>:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000045300000161BAD25DD6.png" width="554" height="177" style="display:inline-block; margin:4px;width:14.646cm;height:4.671cm;" class="odt-zoomable" data-zoom-src="images/100000000000045300000161BAD25DD6.png" /></td></tr></table>
+<p>Sostituiamo il livello [métier] simulato con i livelli [métier, DAO, jpa] implementati tramite EJB nel paragrafo<a href="versione-3-porting-dellapplicazione-pam-su-un-server-applicativo-glassfish.html#serveur-ejb-sunas9"><u><span style="color: #0563c1"> 7.1</span></u></a>:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000045300000161BAD25DD6.png" width="554" height="177" style="display:inline-block; margin:4px;width:14.646cm;height:4.671cm;" class="odt-zoomable" data-zoom-src="images/100000000000045300000161BAD25DD6.png" /></td></tr></table>
 
-<p><a id="refheading87571112820228"></a></p>
-<h2 id="112-il-progetto-netbeans-per-il-livello-web">11.2. <span style="color: #4f81bd">Il progetto NetBeans per il livello web</span></h2>
-<p>Il progetto NetBeans per la versione Web 2 viene creato copiando il progetto precedente:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000497000002C7D3111BD5.png" width="588" height="356" style="display:inline-block; margin:4px;width:15.545cm;height:9.407cm;" class="odt-zoomable" data-zoom-src="images/1000000000000497000002C7D3111BD5.png" /></td></tr></table>
+<p><span id="refheading87571112820228" name="refheading87571112820228" class="odt-bookmark-anchor"></span></p>
+<h2 id="112-il-progetto-netbeans-del-livello-web">11.2. <span style="color: #4f81bd">Il progetto NetBeans del livello web</span></h2>
+<p>Il progetto NetBeans della versione web n. 2 si ottiene copiando il progetto precedente:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000497000002C7D3111BD5.png" width="588" height="356" style="display:inline-block; margin:4px;width:15.545cm;height:9.407cm;" class="odt-zoomable" data-zoom-src="images/1000000000000497000002C7D3111BD5.png" /></td></tr></table>
 
 <ul>
-  <li>[1]: Copia il nuovo progetto e incollalo nella scheda [Progetti],
+  <li>[1]: si copia il nuovo progetto e lo si incolla nella scheda [Projects],
   </li>
-  <li>[2]: assegnare un nome e impostare la cartella,
+  <li>[2]: gli si assegna un nome e si imposta la cartella,
   </li>
   <li>[3]: il progetto è stato creato,
   </li>
 </ul>
 
-<p>Il nuovo progetto ha lo stesso nome di quello precedente. Modifichiamo questo:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000431000002E43405DF57.png" width="537" height="370" style="display:inline-block; margin:4px;width:14.196cm;height:9.79cm;" class="odt-zoomable" data-zoom-src="images/1000000000000431000002E43405DF57.png" /></td></tr></table>
+<p>Il nuovo progetto ha lo stesso nome di quello precedente. Modifichiamo questo aspetto:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000431000002E43405DF57.png" width="537" height="370" style="display:inline-block; margin:4px;width:14.196cm;height:9.79cm;" class="odt-zoomable" data-zoom-src="images/1000000000000431000002E43405DF57.png" /></td></tr></table>
 
 <ul>
-  <li>[4]: Rinominare il progetto,
+  <li>[4]: rinominiamo il progetto,
   </li>
-  <li>[5]: Modifica sia il nome che l&#x27;artifactID.
+  <li>[5]: ne modifichiamo il nome, così come quello di artifactID.
   </li>
 </ul>
 
-<p>Dobbiamo apportare alcune modifiche per adattare questo livello web al suo nuovo ambiente: il livello [business] simulato deve essere sostituito dal livello [business, DAO, JPA] del server realizzato nella Sezione<a href="#serveur-ejb-sunas9"><u><span style="color: #0563c1"> 7.1</span></u></a>. Per farlo, procediamo in due modi:</p>
+<p>Dobbiamo apportare poche modifiche per adattare questo livello web al suo nuovo ambiente: il livello simulato [metier] deve essere sostituito dal livello [metier, DAO, jpa] del server realizzato nel paragrafo<a href="versione-3-porting-dellapplicazione-pam-su-un-server-applicativo-glassfish.html#serveur-ejb-sunas9"><u><span style="color: #0563c1"> 7.1</span></u></a>. A tal fine, procediamo in due modi:</p>
 <ul>
-  <li>rimuoviamo i pacchetti [exception, business, jpa] presenti nel progetto precedente.
+  <li>eliminiamo i pacchetti [exception, metier, jpa] che erano presenti nel progetto precedente.
   </li>
-  <li>Per compensare questa rimozione, aggiungiamo il progetto del server EJB realizzato nella Sezione<a href="#serveur-ejb-sunas9"><u><span style="color: #0563c1"> 7.1</span></u></a> alle dipendenze del progetto web.
+  <li>per compensare questa rimozione, aggiungiamo alle dipendenze del progetto web il progetto del server EJB creato nel paragrafo<a href="versione-3-porting-dellapplicazione-pam-su-un-server-applicativo-glassfish.html#serveur-ejb-sunas9"><u><span style="color: #0563c1"> 7.1</span></u></a>.
   </li>
 </ul>
 
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000052B0000017B70B2923F.png" width="662" height="190" style="display:inline-block; margin:4px;width:17.503cm;height:5.015cm;" class="odt-zoomable" data-zoom-src="images/100000000000052B0000017B70B2923F.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000052B0000017B70B2923F.png" width="662" height="190" style="display:inline-block; margin:4px;width:17.503cm;height:5.015cm;" class="odt-zoomable" data-zoom-src="images/100000000000052B0000017B70B2923F.png" /></td></tr></table>
 
 <ul>
-  <li>In [1], aggiungiamo una dipendenza al progetto,
+  <li>in [1], si aggiunge una dipendenza al progetto,
   </li>
-  <li>in [2], selezioniamo il progetto Maven per il livello [business]. In [3], ne specifichiamo il tipo, mentre in [4] ne indichiamo l&#x27;ambito. L&#x27;ambito è impostato su `<i>provided</i>` per indicare che sarà fornito al modulo web dal suo ambiente di esecuzione. Vedremo tra poco che sarà fornito da un&#x27;applicazione aziendale,
+  <li>in [2], si seleziona il progetto Maven del livello [métier]. In [3], se ne specifica il tipo e in [4] il suo ambito. Quest’ultimo è <i>provided </i>per indicare che verrà fornito (<i>provided</i>) al modulo web dal suo ambiente di lavoro. Vedremo in seguito che gli verrà fornito da un’applicazione aziendale,
   </li>
   <li>in [5], la dipendenza è stata aggiunta.
   </li>
 </ul>
 
-<p>Il file [pom.xml] risulta quindi il seguente:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">boolean</span><span style="color:#000000"> </span><span style="color:#0000c0">viewInfosIsRendered</span><span style="color:#000000">;</span></span></span>
-</code></pre></div>
-
-<p>Ora possiamo rimuovere dal livello [business] i pacchetti che non sono più necessari:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000018E000000F41C10AFE4.png" width="279" height="171" style="display:inline-block; margin:4px;width:7.37cm;height:4.517cm;" class="odt-zoomable" data-zoom-src="images/100000000000018E000000F41C10AFE4.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
-
-<p>Dobbiamo anche modificare il codice nel bean [Form.java]:</p>
+<p>Il file [pom.xml] è quindi il seguente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">dependencies</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">dependency</span><span style="color:#008080">&gt;</span></span></span>
@@ -852,49 +846,66 @@
 <span class="odt-code-line"><span class="odt-code-line-content"> <span style="color:#000000"> </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">dependencies</span><span style="color:#008080">&gt;</span></span></span>
 </code></pre></div>
 
-<p>La riga 7 ha istanziato il livello [business] simulato. Ora deve fare riferimento al livello [business] effettivo. Il codice precedente diventa il seguente:</p>
+<p>Ora possiamo rimuovere i pacchetti del livello [métier] che non sono più necessari:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000018E000000F41C10AFE4.png" width="279" height="171" style="display:inline-block; margin:4px;width:7.37cm;height:4.521cm;" class="odt-zoomable" data-zoom-src="images/100000000000018E000000F41C10AFE4.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<p>Dobbiamo inoltre modificare il codice del bean [Form.java]:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Form {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Form() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// business layer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// livello applicativo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> IMetierLocal metier=</span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Metier();</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// form fields</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// campi del modulo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
 </code></pre></div>
 
-<p>Riga 7: L&#x27;annotazione <strong>@EJB</strong> indica al contenitore servlet — che eseguirà il livello web — di iniettare l&#x27;EJB che implementa l&#x27;interfaccia locale <em>IMetierLocal</em> nel campo <em>business</em> alla riga 8.</p>
-<p>Perché l&#x27;interfaccia locale <em>IMetierLocal</em> anziché l&#x27;interfaccia <em>IMetierRemote</em>? Perché il livello web e il livello EJB girano nella stessa JVM:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000046700000199934CF91D.png" width="564" height="205" style="display:inline-block; margin:4px;width:14.91cm;height:5.412cm;" class="odt-zoomable" data-zoom-src="images/100000000000046700000199934CF91D.png" /></td></tr></table>
+<p>La riga 7 istanziava il livello simulato [métier]. Ora deve fare riferimento al livello reale [métier]. Il codice precedente diventa il seguente:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Form {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Form() {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// livello applicativo</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  @EJB</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> IMetierLocal metier;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// campi del modulo</span></span></span>
+</code></pre></div>
 
-<p>Le classi nel contenitore servlet possono fare riferimento direttamente alle classi EJB nel contenitore EJB.</p>
-<p>Ecco fatto. Il nostro livello web è pronto. La trasformazione è stata semplice perché ci siamo preoccupati di simulare il livello [business] utilizzando una classe conforme all&#x27;interfaccia <em>IMetierLocal</em> implementata dal vero e proprio livello [business].</p>
-<p><a id="refheading87573112820228"></a></p>
-<h2 id="113-il-progetto-netbeans-per-lapplicazione-aziendale">11.3. <span style="color: #4f81bd">Il progetto NetBeans per l&#x27;applicazione aziendale</span></h2>
-<p>Un&#x27;applicazione enterprise consente la distribuzione simultanea del livello [web] e del livello EJB di un&#x27;applicazione su un server applicativo, rispettivamente nel contenitore servlet e nel contenitore EJB.</p>
+<p>Riga 7: l&#x27;annotazione <strong>@EJB</strong> indica al contenitore di servlet che eseguirà il livello web di iniettare nel campo <em>metier</em> del livello 8 l&#x27;EJB che implementa l&#x27;interfaccia locale <em>IMetierLocal</em>.</p>
+<p>Perché l’interfaccia locale <em>IMetierLocal</em> anziché l’interfaccia <em>IMetierRemote</em>? Perché il livello web e il livello EJB vengono eseguiti nella stessa JVM:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000046700000199934CF91D.png" width="564" height="205" style="display:inline-block; margin:4px;width:14.91cm;height:5.412cm;" class="odt-zoomable" data-zoom-src="images/100000000000046700000199934CF91D.png" /></td></tr></table>
+
+<p>Le classi del contenitore dei servlet possono fare riferimento direttamente alle classi EJB del contenitore EJB.</p>
+<p>Questo è tutto. Il nostro livello web è pronto. La trasformazione è stata semplice perché ci siamo preoccupati di simulare il livello [métier] tramite una classe che rispettava l’interfaccia <em>IMetierLocal</em> implementata dal livello [métier] reale.</p>
+<p><span id="refheading87573112820228" name="refheading87573112820228" class="odt-bookmark-anchor"></span></p>
+<h2 id="113-il-progetto-netbeans-dellapplicazione-aziendale">11.3. <span style="color: #4f81bd">Il progetto NetBeans dell’applicazione aziendale</span></h2>
+<p>Un’applicazione aziendale consente la distribuzione simultanea su un server applicativo sia del livello [web] che del livello EJB di un’applicazione, rispettivamente nel contenitore dei servlet e nel contenitore EJB.</p>
 <p>Procediamo come segue:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000004F6000001564302CEC5.png" width="635" height="171" style="display:inline-block; margin:4px;width:16.801cm;height:4.524cm;" class="odt-zoomable" data-zoom-src="images/10000000000004F6000001564302CEC5.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004F6000001564302CEC5.png" width="635" height="171" style="display:inline-block; margin:4px;width:16.801cm;height:4.524cm;" class="odt-zoomable" data-zoom-src="images/10000000000004F6000001564302CEC5.png" /></td></tr></table>
 
 <ul>
-  <li>in [1], creiamo un nuovo progetto
+  <li>da [1], si crea un nuovo progetto
   </li>
-  <li>in [2], selezioniamo la categoria [Maven]
+  <li>in [2], si seleziona la categoria [Maven]
   </li>
-  <li>in [3], selezioniamo il tipo [Enterprise Application]
+  <li>in [3], si seleziona il tipo [Enterprise Application]
   </li>
-  <li>in [4], diamo un nome al progetto
+  <li>in [4], si assegna un nome al progetto
   </li>
 </ul>
 
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000002D100000108978FF955.png" width="361" height="132" style="display:inline-block; margin:4px;width:9.539cm;height:3.493cm;" class="odt-zoomable" data-zoom-src="images/10000000000002D100000108978FF955.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000002D100000108978FF955.png" width="361" height="132" style="display:inline-block; margin:4px;width:9.539cm;height:3.493cm;" class="odt-zoomable" data-zoom-src="images/10000000000002D100000108978FF955.png" /></td></tr></table>
 
 <ul>
-  <li>In [5], scegliamo Java EE 6
+  <li>in [5], si sceglie Java EE 6
   </li>
-  <li>In [6], un progetto aziendale può includere fino a due tipi di moduli:
+  <li>in [6], un progetto aziendale può comprendere fino a due tipi di moduli:
     <ul>
       <li>un modulo <b>EJB</b>
       </li>
@@ -904,68 +915,72 @@
   </li>
 </ul>
 
-<p>Quando si crea il progetto enterprise, è possibile richiedere la creazione di questi due moduli, che inizialmente saranno vuoti. Un progetto enterprise viene utilizzato esclusivamente per distribuire i moduli che contiene. Oltre a ciò, è un guscio vuoto. Qui, vogliamo distribuire:</p>
+<p>È possibile richiedere, contestualmente alla creazione del progetto aziendale, la creazione di questi due moduli, che inizialmente saranno vuoti. Un progetto aziendale serve esclusivamente alla distribuzione dei moduli che ne fanno parte. Al di fuori di questo, è un guscio vuoto. In questo caso, vogliamo distribuire:</p>
 <ul>
-  <li>un modulo web esistente [mv-pam-jsf2-alone]. Pertanto, non è necessario creare un nuovo modulo web.
+  <li>un modulo web esistente [mv-pam-jsf2-alone]. È quindi inutile creare un nuovo modulo web.
   </li>
-  <li>un modulo EJB esistente [mv-pam-ejb-metier-dao-eclipselink]. Anche in questo caso, non è necessario crearne uno nuovo.
+  <li>un modulo EJB esistente, ovvero [mv-pam-ejb-metier-dao-eclipselink]. Anche in questo caso, è inutile crearne uno nuovo.
   </li>
 </ul>
 
-<p>In [6], creiamo un progetto enterprise senza moduli. Aggiungeremo i suoi moduli <strong>web</strong> ed <strong>EJB</strong> in seguito.</p>
+<p>In [6] creiamo un progetto aziendale senza moduli. Aggiungeremo i moduli <strong>web</strong> e <strong>EJB</strong> in un secondo momento.</p>
 <ul>
-  <li>In [7] sono stati creati due progetti Maven. Il progetto enterprise è quello con il suffisso <b>.ear</b>. L&#x27;altro progetto è un progetto Maven padre del primo. Non ci occuperemo di esso.
+  <li>In [7] sono stati creati due progetti Maven. Il progetto aziendale è quello con il suffisso <b>ear</b>. L’altro progetto è un progetto Maven padre del precedente. Non ce ne occuperemo.
   </li>
 </ul>
 
-<p>Aggiungiamo il modulo web e il modulo EJB al progetto enterprise:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000052B00000170E5139430.png" width="662" height="184" style="display:inline-block; margin:4px;width:17.503cm;height:4.868cm;" class="odt-zoomable" data-zoom-src="images/100000000000052B00000170E5139430.png" /></td></tr></table>
+<p>Aggiungiamo il modulo web e il modulo EJB al progetto aziendale:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000052B00000170E5139430.png" width="662" height="184" style="display:inline-block; margin:4px;width:17.503cm;height:4.868cm;" class="odt-zoomable" data-zoom-src="images/100000000000052B00000170E5139430.png" /></td></tr></table>
 
 <ul>
-  <li>In [1], aggiungere una nuova dipendenza,
+  <li>in [1], aggiunta di una nuova dipendenza,
   </li>
-  <li>in [2], aggiungi il progetto EJB [mv-pam-ejb-metier-dao-eclipselink]. Nota il suo tipo <i>EJB</i>,
+  <li>in [2], aggiungiamo il progetto EJB [mv-pam-ejb-metier-dao-eclipselink]. Si noti il suo tipo <i>ejb</i>,
   </li>
-  <li>in [3], aggiungi il progetto web [mv-pam-jsf2-ejb]. Nota che il suo tipo è <i>war</i>.
+  <li>in [3], aggiunta del progetto web [mv-pam-jsf2-ejb]. Si noti il suo tipo <i>war</i>.
   </li>
 </ul>
 
 <p>Il file [pom.xml] risulta quindi il seguente:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Form {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Form() {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// business layer</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  @EJB</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> IMetierLocal metier;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// form fields</span></span></span>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">dependencies</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">dependency</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">groupId</span><span style="color:#008080">&gt;</span><span style="color:#000000">${project.groupId}</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">groupId</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">artifactId</span><span style="color:#008080">&gt;</span><span style="color:#000000">mv-pam-ejb-metier-dao-eclipselink</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">artifactId</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">version</span><span style="color:#008080">&gt;</span><span style="color:#000000">${project.version}</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">version</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">type</span><span style="color:#008080">&gt;</span><span style="color:#000000">ejb</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">type</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">dependency</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">dependency</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">groupId</span><span style="color:#008080">&gt;</span><span style="color:#000000">${project.groupId}</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">groupId</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">artifactId</span><span style="color:#008080">&gt;</span><span style="color:#000000">mv-pam-jsf2-ejb</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">artifactId</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">version</span><span style="color:#008080">&gt;</span><span style="color:#000000">${project.version}</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">version</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">type</span><span style="color:#008080">&gt;</span><span style="color:#000000">war</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">type</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">dependency</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">dependencies</span><span style="color:#008080">&gt;</span></span></span>
 </code></pre></div>
 
-<p>Prima di distribuire l&#x27;applicazione aziendale [mv-pam-webapp-ear], assicurarsi che il database MySQL [dbpam_eclipselink] esista e sia popolato. Una volta fatto ciò, è possibile distribuire l&#x27;applicazione aziendale [mv-pam-webapp-ear]:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000323000001764610323D.png" width="402" height="187" style="display:inline-block; margin:4px;width:10.624cm;height:4.948cm;" class="odt-zoomable" data-zoom-src="images/1000000000000323000001764610323D.png" /></td></tr></table>
+<p>Prima della distribuzione dell&#x27;applicazione aziendale [mv-pam-webapp-ear], ci si assicurerà che il database MySQL [dbpam_eclipselink] esista e sia popolato. Fatto ciò, è possibile distribuire l’applicazione aziendale [mv-pam-webapp-ear]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000323000001764610323D.png" width="402" height="187" style="display:inline-block; margin:4px;width:10.624cm;height:4.948cm;" class="odt-zoomable" data-zoom-src="images/1000000000000323000001764610323D.png" /></td></tr></table>
 
 <ul>
   <li>in [1], l&#x27;applicazione aziendale è stata distribuita
   </li>
-  <li>in [2], l&#x27;applicazione aziendale [mv-pam-webapp-ear] è stata distribuita con successo.
+  <li>in [2], l&#x27;applicazione aziendale [mv-pam-webapp-ear] è stata distribuita correttamente.
   </li>
 </ul>
 
 <p><span style="color: #000000">Nel browser viene visualizzata la seguente pagina:</span></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000003AC000001AA2F665EA3.png" width="470" height="213" style="display:inline-block; margin:4px;width:12.435cm;height:5.636cm;" class="odt-zoomable" data-zoom-src="images/10000000000003AC000001AA2F665EA3.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000003AC000001AA2F665EA3.png" width="470" height="213" style="display:inline-block; margin:4px;width:12.435cm;height:5.636cm;" class="odt-zoomable" data-zoom-src="images/10000000000003AC000001AA2F665EA3.png" /></td></tr></table>
 
 <ul>
   <li><span style="color: #000000">in [1], l&#x27;URL richiesto</span>
   </li>
-  <li><span style="color: #000000">in [2], l&#x27;elenco dei dipendenti è stato popolato con le voci della tabella [Employees] nel database </span><i><span style="color: #000000">dbpam</span></i><span style="color: #000000">.</span>
+  <li><span style="color: #000000">in [2], l&#x27;elenco dei dipendenti è stato compilato con gli elementi della tabella [Employes] del database </span><i><span style="color: #000000">dbpam</span></i><span style="color: #000000">.</span>
   </li>
 </ul>
 
-<p><span style="color: #000000">Si invita il lettore a ripetere i test della versione Web 1. Ecco un esempio dell&#x27;esecuzione:</span></p>
-<p><img src="images/100000000000024A00000388510FAAC0.png" width="410" height="633" style="width:10.85cm;height:16.738cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000024A00000388510FAAC0.png" /></p>
+<p><span style="color: #000000">Si invita il lettore a ripetere i test della versione web n. 1. Ecco un esempio di esecuzione:</span></p>
+<p><img src="images/100000000000024A00000388510FAAC0.png" width="410" height="633" style="width:10.85cm;height:16.739cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000024A00000388510FAAC0.png" /></p>
 
 
 
